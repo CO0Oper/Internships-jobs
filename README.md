@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2292 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-11-29.
+2294 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-11-30.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,8 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Agoda | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 2026-11-30 |
+| WPP | WPP SSC MY &#124; Internship - Accounting Finance & Masterdata | Petaling Jaya, Selangor, Malaysia | [Apply](https://job-boards.greenhouse.io/wpp/jobs/8958148002) | 2026-11-30 |
 | Agoda | [Summer Internship 2027] Marketing Intern, Creative Design | Bangkok, Thailand | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8419880) | 2026-11-27 |
 | Celonis | Intern AI Solutions & Value Engineering (Agentic Customer Journey) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) | 2026-11-27 |
 | Charles River Associates | Intern (European Competition practice) | Paris, France | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) | 2026-11-27 |
