@@ -1,9 +1,240 @@
 [
  {
+  "company": "GoFundMe",
+  "title": "Corporate Affairs Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380023",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "GoFundMe",
+  "title": "Decision Science Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Langan Engineering & Environmental Services",
+  "title": "Intern/Co-op – Site/Civil Engineering (Spring 2027)",
+  "location": "Parsippany, NJ",
+  "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4526713009",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Snorkel AI",
+  "title": "Research Internship — Human AI Systems",
+  "location": "San Francisco, CA (Hybrid)",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275141004",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Snorkel AI",
+  "title": "Research Internship — Open Benchmarks Red Team",
+  "location": "San Francisco, CA (Hybrid)",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275128004",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Temus",
+  "title": "Corporate Affairs Intern (Jan - June 2027)",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/temus/jobs/5497270008",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Uber Freight",
+  "title": "Sales Development Rep Intern (Summer 2027) ",
+  "location": "Chicago, IL 60607, United States",
+  "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5443920008",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Uber Freight",
+  "title": "Software Engineer Intern - Summer 2027",
+  "location": "Chicago, IL 60607, United States",
+  "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5476043008",
+  "posted": "2026-12-01"
+ },
+ {
   "company": "Agoda",
   "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
   "location": "Singapore",
   "url": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Anduril Industries",
+  "title": "2027 Business Systems Engineer Intern - AES",
+  "location": "Costa Mesa, California, United States",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Anduril Industries",
+  "title": "2027 Division Operations Intern",
+  "location": "Costa Mesa, California, United States",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007?gh_jid=5312278007",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Datadog",
+  "title": "Research Science Intern (PhD)",
+  "location": "New York, New York, USA",
+  "url": "https://careers.datadoghq.com/detail/8288916/?gh_jid=8288916",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Four Hands",
+  "title": "Digital Asset Management Intern",
+  "location": "Austin, TX",
+  "url": "https://job-boards.greenhouse.io/fourhands/jobs/4526916009",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Grupo QuintoAndar",
+  "title": "Legal intern",
+  "location": "Buenos Aires, Buenos Aires, Argentina",
+  "url": "https://job-boards.greenhouse.io/quintoandar/jobs/4433418009",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "GuidePoint Security",
+  "title": "Sales & Strategic Account Development Intern - GPSU/NE",
+  "location": "Remote",
+  "url": "https://boards.greenhouse.io/guidepointsecurity/jobs/6273899004?gh_jid=6273899004",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Gusto",
+  "title": "Software Engineer Internship (Summer 2027)",
+  "location": "New York, NY - Hybrid; San Francisco, CA - Hybrid",
+  "url": "https://job-boards.greenhouse.io/gusto/jobs/8415853",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "iCapital",
+  "title": "Client Management, Wealth Managers - Summer 2027 Intern",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8956525002",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Integrated Content & Communications Intern",
+  "location": "Amsterdam, NH",
+  "url": "https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Business Operations Intern",
+  "location": "Amsterdam, NH",
+  "url": "https://lucidmotors.com/careers/search/5306691007?gh_jid=5306691007",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Minitab",
+  "title": "Digital Marketing Intern",
+  "location": "Chicago, Illinois, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8219887003",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Minitab",
+  "title": "PR & Communications Intern",
+  "location": "State College, Pennsylvania, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8200392003",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Minitab",
+  "title": "Graphic Design Intern",
+  "location": "Chicago, Illinois, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8200393003",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Minitab",
+  "title": "Content Marketing Intern",
+  "location": "Chicago, Illinois, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8200394003",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "National Information Solutions Cooperative (NISC)",
+  "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
+  "location": "Mandan, ND",
+  "url": "https://job-boards.greenhouse.io/nisc/jobs/8430969",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Pediatrics Plus Website",
+  "title": "Special Projects - Admin Intern",
+  "location": "Conway, Arkansas, United States",
+  "url": "https://job-boards.greenhouse.io/pediatricsplus/jobs/4731219006",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Prometheus Real Estate Group",
+  "title": "Prometheus Summer Internship - Acquisitions, Development & Construction ",
+  "location": "San Mateo, California, United States",
+  "url": "https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8219548003",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Qube Research & Technologies",
+  "title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Raisin",
+  "title": "Intern Bank Intelligence (m/f/d)",
+  "location": "Berlin, Berlin, Germany",
+  "url": "https://job-boards.eu.greenhouse.io/raisin/jobs/5054820101",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Rondo Energy",
+  "title": "Thermal CFD & FEA Simulation Intern",
+  "location": "Alameda, CA",
+  "url": "https://job-boards.greenhouse.io/rondoenergy/jobs/4732742006",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Southern Poverty Law Center",
+  "title": "Intern, Development - Systems & Data Integrity (Summer 2027)",
+  "location": "Atlanta, GA; Montgomery, AL",
+  "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8965539002",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Finance Intern",
+  "location": "Minneapolis, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4526676009",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Talent Acquisition Intern",
+  "location": "Minneapolis, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4526128009",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Uber Freight",
+  "title": "TM Operations Intern - Summer 2027",
+  "location": "Exton, PA 19341, United States",
+  "url": "https://job-boards.greenhouse.io/uberfreight/jobs/5497041008",
+  "posted": "2026-11-30"
+ },
+ {
+  "company": "Woolpert",
+  "title": "Survey Internship (Summer 2027)",
+  "location": "Boston, MA",
+  "url": "https://job-boards.greenhouse.io/woolpert/jobs/4426161009",
   "posted": "2026-11-30"
  },
  {
