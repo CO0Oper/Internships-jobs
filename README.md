@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2327 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-01.
+2391 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-02.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,12 +14,76 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Airbnb | Legal Intern, Privacy | United States | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) | 2026-12-02 |
+| Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California, United States | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | 2026-12-02 |
+| Snorkel AI | Research Internship — RL | San Francisco, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) | 2026-12-02 |
+| Airbnb | Legal Intern, General Counsel | United States | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) | 2026-12-01 |
+| Airbnb | Legal Intern, Tax | United States | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) | 2026-12-01 |
+| Aircall.io, Inc. | Sales Intern - DACH Market (6 months) | Paris Office | [Apply](https://job-boards.greenhouse.io/aircallioinc/jobs/4520809009) | 2026-12-01 |
+| Anduril Industries | 2027 Optical Engineer Intern | Boulder, Colorado, United States; Waltham, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) | 2026-12-01 |
+| Bandwidth | Data Platform Engineer Intern - Summer 2027 | Raleigh, NC | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) | 2026-12-01 |
+| Bitpanda | Intern, Engineering | Vienna, Vienna, Austria | [Apply](https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101) | 2026-12-01 |
+| Charles River Associates | Intern/Strategy Consulting (Life Sciences practice) - Summer 2027 | Zurich, Switzerland | [Apply](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8416829) | 2026-12-01 |
+| Financial Times | Advertising Client Services Intern (12 months) | United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5055025101) | 2026-12-01 |
+| Formlabs | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) | 2026-12-01 |
+| Formlabs | Technology Operations Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614) | 2026-12-01 |
+| Galaxy | 2027 Data Center Finance Intern - NYC | New York | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) | 2026-12-01 |
 | GoFundMe | Corporate Affairs Intern, Summer 2027 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380023) | 2026-12-01 |
 | GoFundMe | Decision Science Intern, Summer 2027 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380488) | 2026-12-01 |
+| Hootsuite | Co-op/Intern, Product Management - Winter 2027 | London | [Apply](https://job-boards.greenhouse.io/hootsuite/jobs/8435156) | 2026-12-01 |
+| Hut 8 | Supply Chain Intern | Miami, FL | [Apply](https://job-boards.greenhouse.io/hut8/jobs/5497653008) | 2026-12-01 |
+| Jomboy Media | E-commerce Strategy Internship- Spring 2027 | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009) | 2026-12-01 |
+| Juno | Pre-MBA Growth Intern (Remote) | Remote, United States | [Apply](https://job-boards.greenhouse.io/juno/jobs/4526873009) | 2026-12-01 |
 | Langan Engineering & Environmental Services | Intern/Co-op – Site/Civil Engineering (Spring 2027) | Parsippany, NJ | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4526713009) | 2026-12-01 |
+| Lucid Motors | Intern, IT Infrastructure, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007) | 2026-12-01 |
+| Machinify | Finance and Accounting Internship - Summer of 2027 | US | [Apply](https://job-boards.greenhouse.io/machinifyinc/jobs/4526198009) | 2026-12-01 |
+| Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220103003) | 2026-12-01 |
+| Moloco | Software Engineer Intern (2027 Summer U.S.) | Menlo Park, California, United States; Seattle, Washington, United States | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8220100003) | 2026-12-01 |
+| OpenSesame | AI Internship - Summer 2027 | Remote | [Apply](https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502) | 2026-12-01 |
+| Podium | Product Intern | Lehi, Utah | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8395930) | 2026-12-01 |
+| Re:Build Manufacturing | Mechanical Engineering Co-op (Summer-Fall 2027) | Rochester, NY | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005) | 2026-12-01 |
+| Robinhood | Capital Markets Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892) | 2026-12-01 |
+| Robinhood | Crypto Legal Intern (Summer 2027) | Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792) | 2026-12-01 |
+| Robinhood | Enterprise Risk Management Intern (Summer 2027) | Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861) | 2026-12-01 |
+| Robinhood | Internal Audit Intern (Summer 2027) | Chicago, IL; Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547) | 2026-12-01 |
+| Robinhood | Investor Relations Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891) | 2026-12-01 |
+| Robinhood | Product Regulatory and Privacy Intern (Summer 2027) | New York, NY; Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091) | 2026-12-01 |
+| Robinhood | Government Affairs Intern (Summer 2027) | Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762) | 2026-12-01 |
+| Robinhood | Corporate and Commercial Legal Intern (Summer 2027) | Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840) | 2026-12-01 |
+| Robinhood | Corporate Systems Intern (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411) | 2026-12-01 |
+| Robinhood | Corporate Treasury Operations Intern (Summer 2027) | New York, NY; Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835) | 2026-12-01 |
+| Robinhood | Crypto Compliance Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058) | 2026-12-01 |
+| Robinhood | Enterprise Security Intern (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) | 2026-12-01 |
+| Robinhood | External Affairs Intern (Summer 2027) | New York, NY; Washington, DC | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292) | 2026-12-01 |
+| Robinhood | Finance and Strategy Intern (Summer 2027) | Menlo Park, CA; New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830) | 2026-12-01 |
+| Robinhood | Financial Analyst Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) | 2026-12-01 |
+| Robinhood | Internal Communications Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429) | 2026-12-01 |
+| Robinhood | Product Design Intern (Summer 2027) | New York, NY | [Apply](https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644) | 2026-12-01 |
+| Robinhood | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) | 2026-12-01 |
+| Rocket Lab Corporation | RF Design Intern | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8217182003) | 2026-12-01 |
+| Samsung Research America Internship | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002) | 2026-12-01 |
+| Senra Systems | Emerging Talent - Supply Chain Operations Intern 2027 | Cypress, California, United States | [Apply](https://job-boards.greenhouse.io/senrasystems/jobs/5498008008) | 2026-12-01 |
+| SharkNinja | Applied AI & Analytics Intern | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006) | 2026-12-01 |
+| SharkNinja | Spring 2027: HR Operations & AI Intern | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006) | 2026-12-01 |
 | Snorkel AI | Research Internship — Human AI Systems | San Francisco, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) | 2026-12-01 |
 | Snorkel AI | Research Internship — Open Benchmarks Red Team | San Francisco, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275128004) | 2026-12-01 |
+| Snorkel AI | Research Internship — Frontier Benchmarks & Environments | San Francisco, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6275583004) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Business & Legal Affairs Internship, New York City - Onsite | United States, New York, New York | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Internship, Los Angeles - Onsite | United States, California, Los Angeles | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8965995002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Internship, New York City - Onsite | United States, New York, New York | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8965980002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Provident Entertainment Marketing Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Design and Production Internship, Los Angeles - Onsite | United States, California, Los Angeles | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966042002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Design and Production Internship, New York - Onsite | United States, New York, New York | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966034002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Internship, Miami - Onsite | United States, Florida, Miami | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966002002) | 2026-12-01 |
+| Sony Music Global Job Board | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite | United States, Tennessee, Nashville | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002) | 2026-12-01 |
+| Southern Poverty Law Center | Intern, Monitoring, Evaluation, Accountability and Learning (MEAL) (Summer 2027) | Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8967767002) | 2026-12-01 |
 | Temus | Corporate Affairs Intern (Jan - June 2027) | Singapore | [Apply](https://job-boards.greenhouse.io/temus/jobs/5497270008) | 2026-12-01 |
+| Tensordyne | System Software / Embedded Intern, Summer 2027 | Sunnyvale | [Apply](https://job-boards.greenhouse.io/tensordyne/jobs/8967812002) | 2026-12-01 |
+| Tenstorrent University Jobs | IT Systems Administrator Co-Op | Toronto, Ontario, Canada | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) | 2026-12-01 |
+| The Florida Panthers | Florida Panthers 2027 Summer Internship Program | Sunrise, FL 33323 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) | 2026-12-01 |
+| Trace3 | Workforce & Community Engagement Intern | Irvine, CA, United States | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8406389) | 2026-12-01 |
 | Uber Freight | Sales Development Rep Intern (Summer 2027) | Chicago, IL 60607, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) | 2026-12-01 |
 | Uber Freight | Software Engineer Intern - Summer 2027 | Chicago, IL 60607, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) | 2026-12-01 |
 | Agoda | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 2026-11-30 |

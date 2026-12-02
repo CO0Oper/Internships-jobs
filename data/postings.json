@@ -1,5 +1,103 @@
 [
  {
+  "company": "Airbnb",
+  "title": "Legal Intern, Privacy",
+  "location": "United States",
+  "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Samsung Semiconductor",
+  "title": "Intern, AI Storage Systems Engineering",
+  "location": "San Jose, California, United States",
+  "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Snorkel AI",
+  "title": "Research Internship — RL",
+  "location": "San Francisco, CA (Hybrid)",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Airbnb",
+  "title": "Legal Intern, General Counsel",
+  "location": "United States",
+  "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Airbnb",
+  "title": "Legal Intern, Tax",
+  "location": "United States",
+  "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Aircall.io, Inc.",
+  "title": "Sales Intern - DACH Market (6 months)",
+  "location": "Paris Office",
+  "url": "https://job-boards.greenhouse.io/aircallioinc/jobs/4520809009",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Anduril Industries",
+  "title": "2027 Optical Engineer Intern",
+  "location": "Boulder, Colorado, United States; Waltham, Massachusetts, United States",
+  "url": "https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Bandwidth",
+  "title": "Data Platform Engineer Intern - Summer 2027",
+  "location": "Raleigh, NC",
+  "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Bitpanda",
+  "title": "Intern, Engineering",
+  "location": "Vienna, Vienna, Austria",
+  "url": "https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Charles River Associates",
+  "title": "Intern/Strategy Consulting (Life Sciences practice) - Summer 2027",
+  "location": "Zurich, Switzerland",
+  "url": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8416829",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Financial Times",
+  "title": "Advertising Client Services Intern (12 months)",
+  "location": "United Kingdom",
+  "url": "https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5055025101",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Formlabs",
+  "title": "Business Systems Engineer Intern (Summer 2027)",
+  "location": "Somerville, MA",
+  "url": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Formlabs",
+  "title": "Technology Operations Intern (Summer 2027)",
+  "location": "Somerville, MA",
+  "url": "https://careers.formlabs.com/job/8434614/apply/?gh_jid=8434614",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Galaxy",
+  "title": "2027 Data Center Finance Intern - NYC",
+  "location": "New York",
+  "url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004",
+  "posted": "2026-12-01"
+ },
+ {
   "company": "GoFundMe",
   "title": "Corporate Affairs Intern, Summer 2027",
   "location": "San Francisco, CA",
@@ -14,10 +112,248 @@
   "posted": "2026-12-01"
  },
  {
+  "company": "Hootsuite",
+  "title": "Co-op/Intern, Product Management - Winter 2027",
+  "location": "London",
+  "url": "https://job-boards.greenhouse.io/hootsuite/jobs/8435156",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Hut 8",
+  "title": "Supply Chain Intern ",
+  "location": "Miami, FL",
+  "url": "https://job-boards.greenhouse.io/hut8/jobs/5497653008",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Jomboy Media",
+  "title": "E-commerce Strategy Internship- Spring 2027",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/jomboymedia/jobs/4528678009",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Juno",
+  "title": "Pre-MBA Growth Intern (Remote)",
+  "location": "Remote, United States",
+  "url": "https://job-boards.greenhouse.io/juno/jobs/4526873009",
+  "posted": "2026-12-01"
+ },
+ {
   "company": "Langan Engineering & Environmental Services",
   "title": "Intern/Co-op – Site/Civil Engineering (Spring 2027)",
   "location": "Parsippany, NJ",
   "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4526713009",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Intern, IT Infrastructure, Summer 2027",
+  "location": "Newark, CA",
+  "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Machinify",
+  "title": "Finance and Accounting Internship - Summer of 2027",
+  "location": "US",
+  "url": "https://job-boards.greenhouse.io/machinifyinc/jobs/4526198009",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Moloco",
+  "title": "Machine Learning Engineer Intern (2027 Summer U.S.)   ",
+  "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Moloco",
+  "title": "Software Engineer Intern (2027 Summer U.S.)   ",
+  "location": "Menlo Park, California, United States; Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "OpenSesame",
+  "title": "AI Internship - Summer 2027",
+  "location": "Remote",
+  "url": "https://boards.greenhouse.io/opensesame/jobs/8435502?gh_jid=8435502",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Podium",
+  "title": "Product Intern",
+  "location": "Lehi, Utah",
+  "url": "https://job-boards.greenhouse.io/podium81/jobs/8395930",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Re:Build Manufacturing",
+  "title": "Mechanical Engineering Co-op (Summer-Fall 2027)",
+  "location": "Rochester, NY",
+  "url": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Capital Markets Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Crypto Legal Intern (Summer 2027)",
+  "location": "Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Enterprise Risk Management Intern (Summer 2027)",
+  "location": "Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Internal Audit Intern (Summer 2027)",
+  "location": "Chicago, IL; Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Investor Relations Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Product Regulatory and Privacy Intern (Summer 2027)",
+  "location": "New York, NY; Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Government Affairs Intern (Summer 2027)",
+  "location": "Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Corporate and Commercial Legal Intern (Summer 2027)",
+  "location": "Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Corporate Systems Intern (Summer 2027)",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Corporate Treasury Operations Intern (Summer 2027)",
+  "location": "New York, NY; Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Crypto Compliance Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Enterprise Security Intern (Summer 2027)",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "External Affairs Intern (Summer 2027)",
+  "location": "New York, NY; Washington, DC",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Finance and Strategy Intern (Summer 2027)",
+  "location": "Menlo Park, CA; New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Financial Analyst Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Internal Communications Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Product Design Intern (Summer 2027)",
+  "location": "New York, NY",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Robinhood",
+  "title": "Software Engineering Intern, iOS (Summer 2027)",
+  "location": "Menlo Park, CA",
+  "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Rocket Lab Corporation",
+  "title": "RF Design Intern",
+  "location": "Long Beach, CA",
+  "url": "https://job-boards.greenhouse.io/rocketlab/jobs/8217182003",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Samsung Research America Internship",
+  "title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
+  "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8962812002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Senra Systems",
+  "title": "Emerging Talent - Supply Chain Operations Intern 2027 ",
+  "location": "Cypress, California, United States",
+  "url": "https://job-boards.greenhouse.io/senrasystems/jobs/5498008008",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "SharkNinja",
+  "title": "Applied AI & Analytics Intern",
+  "location": "Needham, MA, United States",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "SharkNinja",
+  "title": "Spring 2027: HR Operations & AI Intern",
+  "location": "Needham, MA, United States",
+  "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006",
   "posted": "2026-12-01"
  },
  {
@@ -35,10 +371,122 @@
   "posted": "2026-12-01"
  },
  {
+  "company": "Snorkel AI",
+  "title": "Research Internship —  Frontier Benchmarks & Environments ",
+  "location": "San Francisco, CA (Hybrid)",
+  "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Business & Legal Affairs Internship, New York City - Onsite",
+  "location": "United States, New York, New York",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966372002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite",
+  "location": "United States, Tennessee, Nashville",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966008002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Internship, Los Angeles - Onsite",
+  "location": "United States, California, Los Angeles",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8965995002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Internship, New York City - Onsite",
+  "location": "United States, New York, New York",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8965980002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Provident Entertainment Marketing Internship, Nashville, TN - Onsite",
+  "location": "United States, Tennessee, Nashville",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966017002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite",
+  "location": "United States, Tennessee, Nashville",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Design and Production Internship, Los Angeles - Onsite ",
+  "location": "United States, California, Los Angeles",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966042002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Design and Production Internship, New York - Onsite ",
+  "location": "United States, New York, New York",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966034002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Internship, Miami - Onsite",
+  "location": "United States, Florida, Miami",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966002002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Sony Music Global Job Board",
+  "title": "Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN - Onsite",
+  "location": "United States, Tennessee, Nashville",
+  "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Southern Poverty Law Center",
+  "title": "Intern, Monitoring, Evaluation, Accountability and Learning (MEAL) (Summer 2027)",
+  "location": "Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC",
+  "url": "https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8967767002",
+  "posted": "2026-12-01"
+ },
+ {
   "company": "Temus",
   "title": "Corporate Affairs Intern (Jan - June 2027)",
   "location": "Singapore",
   "url": "https://job-boards.greenhouse.io/temus/jobs/5497270008",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Tensordyne",
+  "title": "System Software / Embedded Intern, Summer 2027",
+  "location": "Sunnyvale",
+  "url": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Tenstorrent University Jobs",
+  "title": "IT Systems Administrator Co-Op",
+  "location": "Toronto, Ontario, Canada",
+  "url": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "The Florida Panthers",
+  "title": "Florida Panthers 2027 Summer Internship Program",
+  "location": "Sunrise, FL 33323",
+  "url": "https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Trace3",
+  "title": "Workforce & Community Engagement Intern",
+  "location": "Irvine, CA, United States",
+  "url": "https://job-boards.greenhouse.io/trace3/jobs/8406389",
   "posted": "2026-12-01"
  },
  {
