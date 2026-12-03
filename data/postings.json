@@ -1,9 +1,226 @@
 [
  {
+  "company": "GoFundMe",
+  "title": "Software Engineer Intern, Summer 2027",
+  "location": "Remote",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "SK hynix memory solutions America Inc.",
+  "title": "ECC Design Engineering Intern",
+  "location": "San Jose",
+  "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Workato",
+  "title": "Intern, Product Management",
+  "location": "Palo Alto, California",
+  "url": "https://www.workato.com/careers?gh_jid=8968192002#open-roles",
+  "posted": "2026-12-03"
+ },
+ {
   "company": "Airbnb",
   "title": "Legal Intern, Privacy",
   "location": "United States",
   "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Blink Health",
+  "title": "Pharmacy Intern, Part-Time| Onsite- Pittsburgh, Robinson Township",
+  "location": "Pittsburgh, PA",
+  "url": "https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Burgess & Niple",
+  "title": "Mechanical Engineering Intern",
+  "location": "Roanoke, VA",
+  "url": "https://job-boards.greenhouse.io/burgessniple/jobs/4525774009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Celonis",
+  "title": "Intern AI & Management Consulting (Agentic Customer Journey)",
+  "location": "Madrid, Spain",
+  "url": "https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Eulerity",
+  "title": "Product Marketing Intern - AI & Automation",
+  "location": "New York, NY",
+  "url": "https://job-boards.greenhouse.io/eulerity/jobs/4733509006",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Formlabs",
+  "title": "Print Production Intern (Summer 2027)",
+  "location": "Somerville, MA",
+  "url": "https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "GoFundMe",
+  "title": "Machine Learning Engineer Intern, Summer 2027",
+  "location": "San Francisco, CA",
+  "url": "https://job-boards.greenhouse.io/gofundme/jobs/8438752",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Graphcore",
+  "title": "Cloud Software Engineering Intern",
+  "location": "Gdańsk, Pomeranian Voivodeship, Poland",
+  "url": "https://job-boards.greenhouse.io/graphcore/jobs/8959826002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Norwegian) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969856002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Swedish) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969853002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern (Located in Cape Town)",
+  "location": "Cape Town, Western Cape, South Africa",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8968733002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Danish) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969864002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in French) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969796002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Italian or Spanish) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969827002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Dutch) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969841002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in German) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969663002",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Konovo",
+  "title": "Quality Assurance Intern",
+  "location": "Bengaluru, Karnataka, India",
+  "url": "https://job-boards.greenhouse.io/konovo/jobs/5473954008",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Langan Engineering & Environmental Services",
+  "title": "Intern/Co-op - GIS (Summer 2027)",
+  "location": "Denver, Colorado, United States",
+  "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Langan Engineering & Environmental Services",
+  "title": "Intern/Co-op - GIS (Summer 2027)",
+  "location": "Philadelphia, PA",
+  "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Langan Engineering & Environmental Services",
+  "title": "Intern/Co-op - GIS (Summer 2027)",
+  "location": "Charlotte, NC",
+  "url": "https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Sales Operations Intern",
+  "location": "Amsterdam, NH",
+  "url": "https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Minitab",
+  "title": "Accounting (Accounts Receivables) Intern",
+  "location": "State College, Pennsylvania, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8200386003",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Minitab",
+  "title": "DevOps Software Engineering Intern",
+  "location": "State College, Pennsylvania, United States",
+  "url": "https://job-boards.greenhouse.io/minitab/jobs/8222281003",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "National Life Insurance Company",
+  "title": "Law & Compliance Intern – Summer 2027",
+  "location": "Addison, TX; Montpelier, VT",
+  "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Olsson",
+  "title": "Student Internship - Environmental Sciences",
+  "location": "Denver, CO",
+  "url": "https://job-boards.greenhouse.io/olsson/jobs/5499141008",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "One Acre Fund",
+  "title": "Global Learning and Development Intern",
+  "location": "Nairobi, Kenya and Kigali, Rwanda",
+  "url": "https://oneacrefund.org/vacancies/?gh_jid=8432902",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Podium",
+  "title": "Software Engineering Intern",
+  "location": "Lehi, Utah",
+  "url": "https://job-boards.greenhouse.io/podium81/jobs/8396524",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "PrizePicks",
+  "title": "Data Science Internship - Spring 2027",
+  "location": "Atlanta, GA preferred, Remote",
+  "url": "https://prizepicks.com/position?gh_jid=8209421003",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Samsung Research America Internship",
+  "title": "2027 Summer Intern, AI Wireless Research",
+  "location": "Berkeley Heights, New Jersey, United States",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002",
   "posted": "2026-12-02"
  },
  {
@@ -18,6 +235,62 @@
   "title": "Research Internship — RL",
   "location": "San Francisco, CA (Hybrid)",
   "url": "https://job-boards.greenhouse.io/snorkelai/jobs/6277005004",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Industrial Engineer Intern",
+  "location": "New Brighton, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Quality Systems Intern",
+  "location": "New Brighton, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Accounting Intern",
+  "location": "Minneapolis, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Product Engineer Intern",
+  "location": "New Brighton, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Quality Engineer Intern",
+  "location": "New Brighton, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "TraceLink",
+  "title": "Product Manager Intern",
+  "location": "APAC - India - Pune",
+  "url": "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311115007",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "TraceLink",
+  "title": "Product Manager Intern",
+  "location": "APAC - India - Pune",
+  "url": "https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311143007",
+  "posted": "2026-12-02"
+ },
+ {
+  "company": "Workato",
+  "title": "Intern, Product Management",
+  "location": "Singapore",
+  "url": "https://www.workato.com/careers?gh_jid=8952408002#open-roles",
   "posted": "2026-12-02"
  },
  {

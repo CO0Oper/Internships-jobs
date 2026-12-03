@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2391 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-02.
+2430 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-03.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,9 +14,48 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| GoFundMe | Software Engineer Intern, Summer 2027 | Remote | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | 2026-12-03 |
+| SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | 2026-12-03 |
+| Workato | Intern, Product Management | Palo Alto, California | [Apply](https://www.workato.com/careers?gh_jid=8968192002#open-roles) | 2026-12-03 |
 | Airbnb | Legal Intern, Privacy | United States | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) | 2026-12-02 |
+| Blink Health | Pharmacy Intern, Part-Time&#124; Onsite- Pittsburgh, Robinson Township | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | 2026-12-02 |
+| Burgess & Niple | Mechanical Engineering Intern | Roanoke, VA | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4525774009) | 2026-12-02 |
+| Celonis | Intern AI & Management Consulting (Agentic Customer Journey) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003) | 2026-12-02 |
+| Eulerity | Product Marketing Intern - AI & Automation | New York, NY | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4733509006) | 2026-12-02 |
+| Formlabs | Print Production Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8399923/apply/?gh_jid=8399923) | 2026-12-02 |
+| GoFundMe | Machine Learning Engineer Intern, Summer 2027 | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8438752) | 2026-12-02 |
+| Graphcore | Cloud Software Engineering Intern | Gdańsk, Pomeranian Voivodeship, Poland | [Apply](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Norwegian) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969856002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Swedish) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969853002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern (Located in Cape Town) | Cape Town, Western Cape, South Africa | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8968733002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Danish) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969864002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in French) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969796002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Italian or Spanish) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969827002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Dutch) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969841002) | 2026-12-02 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in German) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969663002) | 2026-12-02 |
+| Konovo | Quality Assurance Intern | Bengaluru, Karnataka, India | [Apply](https://job-boards.greenhouse.io/konovo/jobs/5473954008) | 2026-12-02 |
+| Langan Engineering & Environmental Services | Intern/Co-op - GIS (Summer 2027) | Denver, Colorado, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519576009) | 2026-12-02 |
+| Langan Engineering & Environmental Services | Intern/Co-op - GIS (Summer 2027) | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519508009) | 2026-12-02 |
+| Langan Engineering & Environmental Services | Intern/Co-op - GIS (Summer 2027) | Charlotte, NC | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4519474009) | 2026-12-02 |
+| Lucid Motors | Sales Operations Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5306666007?gh_jid=5306666007) | 2026-12-02 |
+| Minitab | Accounting (Accounts Receivables) Intern | State College, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8200386003) | 2026-12-02 |
+| Minitab | DevOps Software Engineering Intern | State College, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222281003) | 2026-12-02 |
+| National Life Insurance Company | Law & Compliance Intern – Summer 2027 | Addison, TX; Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4521767009) | 2026-12-02 |
+| Olsson | Student Internship - Environmental Sciences | Denver, CO | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5499141008) | 2026-12-02 |
+| One Acre Fund | Global Learning and Development Intern | Nairobi, Kenya and Kigali, Rwanda | [Apply](https://oneacrefund.org/vacancies/?gh_jid=8432902) | 2026-12-02 |
+| Podium | Software Engineering Intern | Lehi, Utah | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) | 2026-12-02 |
+| PrizePicks | Data Science Internship - Spring 2027 | Atlanta, GA preferred, Remote | [Apply](https://prizepicks.com/position?gh_jid=8209421003) | 2026-12-02 |
+| Samsung Research America Internship | 2027 Summer Intern, AI Wireless Research | Berkeley Heights, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) | 2026-12-02 |
 | Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California, United States | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) | 2026-12-02 |
 | Snorkel AI | Research Internship — RL | San Francisco, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6277005004) | 2026-12-02 |
+| Tactile Medical | Industrial Engineer Intern | New Brighton, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) | 2026-12-02 |
+| Tactile Medical | Quality Systems Intern | New Brighton, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4520756009) | 2026-12-02 |
+| Tactile Medical | Accounting Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4528752009) | 2026-12-02 |
+| Tactile Medical | Product Engineer Intern | New Brighton, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4520765009) | 2026-12-02 |
+| Tactile Medical | Quality Engineer Intern | New Brighton, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009) | 2026-12-02 |
+| TraceLink | Product Manager Intern | APAC - India - Pune | [Apply](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311115007) | 2026-12-02 |
+| TraceLink | Product Manager Intern | APAC - India - Pune | [Apply](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311143007) | 2026-12-02 |
+| Workato | Intern, Product Management | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8952408002#open-roles) | 2026-12-02 |
 | Airbnb | Legal Intern, General Counsel | United States | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) | 2026-12-01 |
 | Airbnb | Legal Intern, Tax | United States | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) | 2026-12-01 |
 | Aircall.io, Inc. | Sales Intern - DACH Market (6 months) | Paris Office | [Apply](https://job-boards.greenhouse.io/aircallioinc/jobs/4520809009) | 2026-12-01 |
