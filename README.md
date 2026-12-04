@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2430 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-03.
+2458 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-04.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,8 +14,35 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Moment Energy | Accounting Co-op | Surrey, BC | [Apply](https://job-boards.greenhouse.io/momentenergy/jobs/4533557009) | 2026-12-04 |
+| OpenSesame | Curation Internship - Summer 2027 | Remote | [Apply](https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587) | 2026-12-04 |
+| Capco | Capco Summer Internship Program - Sales - CHI 2027 | US - Chicago | [Apply](https://job-boards.greenhouse.io/capco/jobs/8412194) | 2026-12-03 |
+| Clinton Foundation | Intern, Office of Hillary R. Clinton | New York, New York | [Apply](https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003) | 2026-12-03 |
+| Fever | M&A Integration Intern | Madrid | [Apply](https://job-boards.eu.greenhouse.io/feverup/jobs/4761548101) | 2026-12-03 |
+| GenScript/ProBio | Quality Control (QC) Intern | Seattle, Washington, United States | [Apply](https://job-boards.greenhouse.io/genscript/jobs/5316104007) | 2026-12-03 |
 | GoFundMe | Software Engineer Intern, Summer 2027 | Remote | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) | 2026-12-03 |
+| Human Rights Watch | Crisis, Conflict and Arms Division Intern | London, England, United Kingdom | [Apply](https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002) | 2026-12-03 |
+| iCapital | Pre-Investments Technology - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002) | 2026-12-03 |
+| Internship Program at Reproductive Freedom for All | Intern | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5312884007) | 2026-12-03 |
+| Intradiem | Marketing Intern | Remote, US | [Apply](https://job-boards.greenhouse.io/intradiem/jobs/4733658006) | 2026-12-03 |
+| KnowBe4 | Demand Generation Intern (Fluent in French) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8970686002) | 2026-12-03 |
+| KnowBe4 | Customer Success Manager Intern(Located in Cape Town) | Cape Town, Western Cape, South Africa | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8968663002) | 2026-12-03 |
+| KnowBe4 | Sales Development Representative Intern(Fluent in Polish or Romanian) (Located in the Netherlands) | Utrecht, Netherlands | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8969813002) | 2026-12-03 |
+| KnowBe4 | Sales Development Representative Intern (Located in London) | London, England, United Kingdom | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8968885002) | 2026-12-03 |
+| Konovo | Production Support Intern | Bengaluru, Karnataka, India | [Apply](https://job-boards.greenhouse.io/konovo/jobs/5473974008) | 2026-12-03 |
+| Metron | Technical Summer Internship - Electrical Engineering & Applied Computing | Portland, OR | [Apply](https://job-boards.greenhouse.io/metron/jobs/5316213007) | 2026-12-03 |
+| Mill | Data Infrastructure Intern, Spring 2027 | San Bruno, California | [Apply](https://job-boards.greenhouse.io/mill/jobs/4760480005) | 2026-12-03 |
+| Power Digital | B2B Copywriting Intern, Spring 2027 | Remote - United States | [Apply](https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007) | 2026-12-03 |
+| Reolink | Digital Media Analyst Internship (Tech E-commerce) | Singapore | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4531819009) | 2026-12-03 |
+| Schonfeld | 2027 Core Operations Intern | Singapore, Central, Singapore | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8346893) | 2026-12-03 |
+| Sertis | Software Engineer Intern | Bangkok, Bangkok Metropolis, Thailand | [Apply](https://job-boards.greenhouse.io/sertis/jobs/8970273002) | 2026-12-03 |
 | SK hynix memory solutions America Inc. | ECC Design Engineering Intern | San Jose | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) | 2026-12-03 |
+| Tactile Medical | Market Access Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532968009) | 2026-12-03 |
+| Tactile Medical | Supply Chain Intern | New Brighton, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523825009) | 2026-12-03 |
+| Tactile Medical | Payer Relations Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009) | 2026-12-03 |
+| VML/WPP Enterprise Solutions | Client Service Intern | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8970262002) | 2026-12-03 |
+| VTEX | Data Intern | São Paulo, Sao Paulo, Brazil | [Apply](https://job-boards.greenhouse.io/vtex/jobs/6279873004) | 2026-12-03 |
+| Weight Watchers | Service Desk Logistics Intern | United States - New York | [Apply](https://job-boards.greenhouse.io/ww/jobs/5498869008) | 2026-12-03 |
 | Workato | Intern, Product Management | Palo Alto, California | [Apply](https://www.workato.com/careers?gh_jid=8968192002#open-roles) | 2026-12-03 |
 | Airbnb | Legal Intern, Privacy | United States | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) | 2026-12-02 |
 | Blink Health | Pharmacy Intern, Part-Time&#124; Onsite- Pittsburgh, Robinson Township | Pittsburgh, PA | [Apply](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) | 2026-12-02 |
@@ -123,6 +150,7 @@ Open an issue or PR.
 | Tenstorrent University Jobs | IT Systems Administrator Co-Op | Toronto, Ontario, Canada | [Apply](https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007) | 2026-12-01 |
 | The Florida Panthers | Florida Panthers 2027 Summer Internship Program | Sunrise, FL 33323 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) | 2026-12-01 |
 | Trace3 | Workforce & Community Engagement Intern | Irvine, CA, United States | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8406389) | 2026-12-01 |
+| Trace3 | Workforce & Community Engagement Intern | Irvine, CA, United States | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8406389?gh_jid=8406389) | 2026-12-01 |
 | Uber Freight | Sales Development Rep Intern (Summer 2027) | Chicago, IL 60607, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) | 2026-12-01 |
 | Uber Freight | Software Engineer Intern - Summer 2027 | Chicago, IL 60607, United States | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) | 2026-12-01 |
 | Agoda | [Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months) | Singapore | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8416604) | 2026-11-30 |

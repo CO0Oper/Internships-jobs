@@ -1,5 +1,47 @@
 [
  {
+  "company": "Moment Energy",
+  "title": "Accounting Co-op",
+  "location": "Surrey, BC",
+  "url": "https://job-boards.greenhouse.io/momentenergy/jobs/4533557009",
+  "posted": "2026-12-04"
+ },
+ {
+  "company": "OpenSesame",
+  "title": "Curation Internship - Summer 2027",
+  "location": "Remote",
+  "url": "https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587",
+  "posted": "2026-12-04"
+ },
+ {
+  "company": "Capco",
+  "title": "Capco Summer Internship Program - Sales - CHI 2027",
+  "location": "US - Chicago",
+  "url": "https://job-boards.greenhouse.io/capco/jobs/8412194",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Clinton Foundation",
+  "title": "Intern, Office of Hillary R. Clinton",
+  "location": "New York, New York",
+  "url": "https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Fever",
+  "title": "M&A Integration Intern",
+  "location": "Madrid",
+  "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4761548101",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "GenScript/ProBio",
+  "title": "Quality Control (QC) Intern",
+  "location": "Seattle, Washington, United States",
+  "url": "https://job-boards.greenhouse.io/genscript/jobs/5316104007",
+  "posted": "2026-12-03"
+ },
+ {
   "company": "GoFundMe",
   "title": "Software Engineer Intern, Summer 2027",
   "location": "Remote",
@@ -7,10 +49,157 @@
   "posted": "2026-12-03"
  },
  {
+  "company": "Human Rights Watch",
+  "title": "Crisis, Conflict and Arms Division Intern",
+  "location": "London, England, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "iCapital",
+  "title": "Pre-Investments Technology - Summer 2027 Intern",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Internship Program at Reproductive Freedom for All",
+  "title": "Intern",
+  "location": "Phoenix, AZ",
+  "url": "https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5312884007",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Intradiem",
+  "title": "Marketing Intern",
+  "location": "Remote, US",
+  "url": "https://job-boards.greenhouse.io/intradiem/jobs/4733658006",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Demand Generation Intern (Fluent in French) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8970686002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Customer Success Manager Intern(Located in Cape Town)",
+  "location": "Cape Town, Western Cape, South Africa",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8968663002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern(Fluent in Polish or Romanian) (Located in the Netherlands)",
+  "location": "Utrecht, Netherlands",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8969813002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "KnowBe4",
+  "title": "Sales Development Representative Intern (Located in London)",
+  "location": "London, England, United Kingdom",
+  "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8968885002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Konovo",
+  "title": "Production Support Intern",
+  "location": "Bengaluru, Karnataka, India",
+  "url": "https://job-boards.greenhouse.io/konovo/jobs/5473974008",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Metron",
+  "title": "Technical Summer Internship - Electrical Engineering & Applied Computing",
+  "location": "Portland, OR",
+  "url": "https://job-boards.greenhouse.io/metron/jobs/5316213007",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Mill",
+  "title": "Data Infrastructure Intern, Spring 2027",
+  "location": "San Bruno, California",
+  "url": "https://job-boards.greenhouse.io/mill/jobs/4760480005",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Power Digital",
+  "title": "B2B Copywriting Intern, Spring 2027",
+  "location": "Remote - United States",
+  "url": "https://job-boards.greenhouse.io/powerdigitalmarketing/jobs/5316103007",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Reolink",
+  "title": "Digital Media Analyst Internship (Tech E-commerce)",
+  "location": "Singapore",
+  "url": "https://job-boards.greenhouse.io/reolink/jobs/4531819009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Schonfeld",
+  "title": "2027 Core Operations Intern",
+  "location": "Singapore, Central, Singapore",
+  "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8346893",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Sertis",
+  "title": "Software Engineer Intern",
+  "location": "Bangkok, Bangkok Metropolis, Thailand",
+  "url": "https://job-boards.greenhouse.io/sertis/jobs/8970273002",
+  "posted": "2026-12-03"
+ },
+ {
   "company": "SK hynix memory solutions America Inc.",
   "title": "ECC Design Engineering Intern",
   "location": "San Jose",
   "url": "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Market Access Intern",
+  "location": "Minneapolis, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4532968009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Supply Chain Intern",
+  "location": "New Brighton, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4523825009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Tactile Medical",
+  "title": "Payer Relations Intern",
+  "location": "Minneapolis, Minnesota",
+  "url": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "VML/WPP Enterprise Solutions",
+  "title": "Client Service Intern",
+  "location": "Singapore, Singapore",
+  "url": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8970262002",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "VTEX",
+  "title": "Data Intern ",
+  "location": "São Paulo, Sao Paulo, Brazil",
+  "url": "https://job-boards.greenhouse.io/vtex/jobs/6279873004",
+  "posted": "2026-12-03"
+ },
+ {
+  "company": "Weight Watchers",
+  "title": "Service Desk Logistics Intern",
+  "location": "United States - New York",
+  "url": "https://job-boards.greenhouse.io/ww/jobs/5498869008",
   "posted": "2026-12-03"
  },
  {
@@ -760,6 +949,13 @@
   "title": "Workforce & Community Engagement Intern",
   "location": "Irvine, CA, United States",
   "url": "https://job-boards.greenhouse.io/trace3/jobs/8406389",
+  "posted": "2026-12-01"
+ },
+ {
+  "company": "Trace3",
+  "title": "Workforce & Community Engagement Intern",
+  "location": "Irvine, CA, United States",
+  "url": "https://job-boards.greenhouse.io/trace3/jobs/8406389?gh_jid=8406389",
   "posted": "2026-12-01"
  },
  {
