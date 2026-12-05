@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2458 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-04.
+2502 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-05.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,8 +14,52 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| TerraPower LLC. | Business Development and Strategy Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535635009) | 2026-12-05 |
+| TerraPower LLC. | Operations Technical Data Intern | Everett, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) | 2026-12-05 |
+| TerraPower LLC. | Equipment Supply Management Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535618009) | 2026-12-05 |
+| TerraPower LLC. | Fuel Delivery Support Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535613009) | 2026-12-05 |
+| TerraPower LLC. | Health Physicist Intern | Everett, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535637009) | 2026-12-05 |
+| TerraPower LLC. | Probabilistic Risk Assessment (PRA) Engineer Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535620009) | 2026-12-05 |
+| TerraPower LLC. | R&D Radiochemistry Intern - TPI | Everett, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535625009) | 2026-12-05 |
+| TerraPower LLC. | Reactor Computational Fluid Dynamics Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535607009) | 2026-12-05 |
+| Ambiq Micro, Inc. | Verification Engineer Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469655009) | 2026-12-04 |
+| DLH | AI & Technology Support Intern (Job 1552) | United States - Remote | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007) | 2026-12-04 |
+| ENSCO - Internships | Information Security Intern | Melbourne, Florida, United States | [Apply](https://job-boards.greenhouse.io/enscointernships/jobs/5502119008) | 2026-12-04 |
+| EquipmentShare | Intern: Accounting | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8446716) | 2026-12-04 |
+| EquipmentShare | Intern: Accounting | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8446892) | 2026-12-04 |
+| EquipmentShare | Intern: Accounting | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8446717) | 2026-12-04 |
+| Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | [Apply](https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006) | 2026-12-04 |
+| Heartflow | System Test Intern (Summer 2027) | San Francisco, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279613004) | 2026-12-04 |
+| Internship Program at Reproductive Freedom for All | Spring 2027 Equity and Culture Intern | Washington, DC | [Apply](https://job-boards.greenhouse.io/reprofreedomforallinternships/jobs/5317193007) | 2026-12-04 |
+| Jencap | 2027 Summer Insurance Internship - Worcester, MA | Worcester, MA | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317349007) | 2026-12-04 |
+| Jencap | 2027 Summer Insurance Internship - Houston, TX | Houston, TX | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5317348007) | 2026-12-04 |
+| Lucid Motors | Accounting Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5316836007?gh_jid=5316836007) | 2026-12-04 |
+| Luno | Countries Intern (6 - 12 month Internship) | Indonesia | [Apply](https://job-boards.greenhouse.io/luno/jobs/8445682) | 2026-12-04 |
+| MacKay | Survey Rod Person Intern | New Orleans, LA | [Apply](https://job-boards.greenhouse.io/mackaysposito/jobs/4532055009) | 2026-12-04 |
 | Moment Energy | Accounting Co-op | Surrey, BC | [Apply](https://job-boards.greenhouse.io/momentenergy/jobs/4533557009) | 2026-12-04 |
 | OpenSesame | Curation Internship - Summer 2027 | Remote | [Apply](https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587) | 2026-12-04 |
+| Peak Energy | Mechanical Design Intern (Summer 2027) | Burlingame, California | [Apply](https://job-boards.greenhouse.io/peakenergy/jobs/5317339007) | 2026-12-04 |
+| SambaNova | Cloud Platform Engineer Intern (India) | Bengaluru, Karnataka, India | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004) | 2026-12-04 |
+| Tactile Medical | Business Process Analyst Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532425009) | 2026-12-04 |
+| Tactile Medical | Data Analytics & Enablement Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4531456009) | 2026-12-04 |
+| Tactile Medical | Digital Firmware Engineer Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009) | 2026-12-04 |
+| Tactile Medical | Human Resources Business Partner Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532981009) | 2026-12-04 |
+| Tactile Medical | Patient Services Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4535008009) | 2026-12-04 |
+| Tactile Medical | Salesforce Software Engineer Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009) | 2026-12-04 |
+| Tanium | Product Management Intern – Summer 2027 | Addison, TX (Hybrid); Bellevue, WA (Hybrid); Durham, NC (Hybrid); Walnut Creek, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8181019) | 2026-12-04 |
+| TerraPower LLC. | AI Developer Intern - Finance | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009) | 2026-12-04 |
+| TerraPower LLC. | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009) | 2026-12-04 |
+| TerraPower LLC. | Digital Twin Developer Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535321009) | 2026-12-04 |
+| TerraPower LLC. | Fuel Performance Model Validation Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009) | 2026-12-04 |
+| TerraPower LLC. | Operations Readiness Intern | Kemmerer, WY | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535350009) | 2026-12-04 |
+| TerraPower LLC. | Project Engineering Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009) | 2026-12-04 |
+| Trade Republic | Talent Retention Intern | Headquarter | [Apply](https://traderepublic.com/en-de/about?jobId=8225376003&gh_jid=8225376003) | 2026-12-04 |
+| Xometry | Corporate Development Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317293007) | 2026-12-04 |
+| Xometry | Recruiting Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | 2026-12-04 |
+| Xometry | SEC Reporting & Technical Accounting Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317427007) | 2026-12-04 |
+| Xometry | Talent Management Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317278007) | 2026-12-04 |
+| Xometry | Marketing Analytics Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317432007) | 2026-12-04 |
+| Xometry | Talent Operations Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317268007) | 2026-12-04 |
 | Capco | Capco Summer Internship Program - Sales - CHI 2027 | US - Chicago | [Apply](https://job-boards.greenhouse.io/capco/jobs/8412194) | 2026-12-03 |
 | Clinton Foundation | Intern, Office of Hillary R. Clinton | New York, New York | [Apply](https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003) | 2026-12-03 |
 | Fever | M&A Integration Intern | Madrid | [Apply](https://job-boards.eu.greenhouse.io/feverup/jobs/4761548101) | 2026-12-03 |
