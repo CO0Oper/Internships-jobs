@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2503 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-07.
+2542 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-08.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,43 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Qube Research & Technologies | 2027 – Internship, Data Scientist | Hong Kong, Singapore | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | 2026-12-08 |
+| Qube Research & Technologies | 2027 – Internship, Quantitative Research (NLP/Deep Learning) | Hong Kong, Singapore | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8975474002) | 2026-12-08 |
+| AccuWeather Careers | Forecasting Intern | State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8456894) | 2026-12-07 |
+| BioMed Realty | Internship – Commercial Real Estate, Cambridge (Summer 2027) | Cambridge, Massachusetts | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734091006) | 2026-12-07 |
+| BioMed Realty | Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | 2026-12-07 |
+| BioMed Realty | Internship - Asset Management & Investments, Cambridge (Summer 2027) | Cambridge, Massachusetts | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734102006) | 2026-12-07 |
+| BioMed Realty | Internship - Asset Management & Investments, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734120006) | 2026-12-07 |
+| BioMed Realty | Internship - Business Transformation, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734128006) | 2026-12-07 |
+| BioMed Realty | Internship - Construction Accounting, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734087006) | 2026-12-07 |
+| BioMed Realty | Internship - Corporate Accounting, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734084006) | 2026-12-07 |
+| BioMed Realty | Internship - Finance, General, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734142006) | 2026-12-07 |
+| BioMed Realty | Internship - Human Resources, HR Systems & Analytics, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734174006) | 2026-12-07 |
+| BioMed Realty | Internship - Human Resources, Learning & Development, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734066006) | 2026-12-07 |
+| BioMed Realty | Internship - Operating Accounting, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734089006) | 2026-12-07 |
+| Center for Strategic and International Studies, Inc. | Spring Intern, Project on Nuclear Issues | Washington, D.C. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4534485009) | 2026-12-07 |
+| Duolingo | Technical Animator, Thrive Intern | Pittsburgh, PA | [Apply](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) | 2026-12-07 |
+| Duolingo | Creative Technology, Thrive Intern | Pittsburgh, PA | [Apply](https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002) | 2026-12-07 |
+| Duolingo | Motion Designer Thrive Intern | Detroit, MI | [Apply](https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002) | 2026-12-07 |
+| GRVTY | AI Scientist Intern | Cambridge, Massachusetts, United States | [Apply](https://job-boards.greenhouse.io/grvty/jobs/4538647009) | 2026-12-07 |
+| Heartflow | Information Security Analyst Intern (Summer 2027) | San Francisco, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6279609004) | 2026-12-07 |
+| Heartflow | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, California | [Apply](https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004) | 2026-12-07 |
+| iCapital | Quality Assurance - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958724002) | 2026-12-07 |
+| iCapital | Data Governance, Engineering and Analytics - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) | 2026-12-07 |
+| iCapital | Platform Infrastructure - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002) | 2026-12-07 |
+| Ivalua | Value Engineering Specialist (3-Month Internship) | Redwood City, CA | [Apply](https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651) | 2026-12-07 |
+| KnowBe4 | Brand Marketing Summer Internship (Hybrid) | Arlington, Virginia | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8974960002) | 2026-12-07 |
+| KnowBe4 | Demand Generation Intern (Fluent in German)(Located in Berlin) | Berlin, Germany | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8970708002) | 2026-12-07 |
+| KnowBe4 | Marketing Intern (Demand Generation) (Located in London) | London, England, United Kingdom | [Apply](https://job-boards.greenhouse.io/knowbe4/jobs/8970698002) | 2026-12-07 |
+| Morrison-Maierle | Civil Engineer Internship | Billings, MT | [Apply](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4538251009) | 2026-12-07 |
+| Samsung Research America Internship | 2027 Spring/Summer Intern, Memory and Personalization | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8973021002) | 2026-12-07 |
+| Sigmoid | Talent Acquisition Intern | Bangalore, Karnataka, India | [Apply](https://job-boards.greenhouse.io/sigmoid/jobs/8974090002) | 2026-12-07 |
+| Strongpoint Partners | Accounting Intern | Chicago, IL | [Apply](https://job-boards.greenhouse.io/strongpointpartners/jobs/5503896008) | 2026-12-07 |
+| SUMMIT One Vanderbilt | MARKETING & SALES INTERN | Paris | [Apply](https://job-boards.greenhouse.io/summitonevanderbilt/jobs/5503665008) | 2026-12-07 |
+| Trace3 | Software Engineer Intern | Colorado Springs, CO | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690) | 2026-12-07 |
+| Varda Space Industries | Supply Chain Internship - Summer 2027 | El Segundo, California, United States | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8222826003) | 2026-12-07 |
+| Woolpert | Aviation Design Intern (Summer 2027) | Indianapolis, IN | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4530739009) | 2026-12-07 |
+| XPENG | Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL | Santa Clara, CA | [Apply](https://job-boards.greenhouse.io/xpengmotors/jobs/8975276002) | 2026-12-07 |
 | Seven Research | Machine Learning Engineer - Summer Intern | New York | [Apply](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008) | 2026-12-05 |
 | TerraPower LLC. | Business Development and Strategy Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535635009) | 2026-12-05 |
 | TerraPower LLC. | Operations Technical Data Intern | Everett, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009) | 2026-12-05 |
@@ -54,6 +91,8 @@ Open an issue or PR.
 | TerraPower LLC. | Fuel Performance Model Validation Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535500009) | 2026-12-04 |
 | TerraPower LLC. | Operations Readiness Intern | Kemmerer, WY | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535350009) | 2026-12-04 |
 | TerraPower LLC. | Project Engineering Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4535490009) | 2026-12-04 |
+| TraceLink | Software Engineer Intern | APAC - India - Pune | [Apply](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5312945007) | 2026-12-04 |
+| TraceLink | Software Engineer Intern | APAC - India - Pune | [Apply](https://www.tracelink.com/about/culture-and-careers/jobs?gh_jid=5311780007) | 2026-12-04 |
 | Trade Republic | Talent Retention Intern | Headquarter | [Apply](https://traderepublic.com/en-de/about?jobId=8225376003&gh_jid=8225376003) | 2026-12-04 |
 | Xometry | Corporate Development Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317293007) | 2026-12-04 |
 | Xometry | Recruiting Intern | North Bethesda, MD | [Apply](https://job-boards.greenhouse.io/xometry/jobs/5317288007) | 2026-12-04 |
