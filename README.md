@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2542 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-08.
+2601 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-09.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,8 +14,67 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 | Southfield, MI | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) | 2026-12-09 |
+| Samsung Research America Internship | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | 2026-12-09 |
+| SentinelOne | Financial Planning & Analysis Intern | United States - Remote | [Apply](https://www.sentinelone.com/jobs/?gh_jid=8211062003) | 2026-12-09 |
+| Sila | Intern | Alameda, CA | [Apply](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | 2026-12-09 |
+| Varda Space Industries | Structures Engineering Internship - Spring 2027 | El Segundo, California, United States | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003) | 2026-12-09 |
+| Ambiq Micro, Inc. | Marketing Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009) | 2026-12-08 |
+| Ambiq Micro, Inc. | Analog Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) | 2026-12-08 |
+| Ambiq Micro, Inc. | Physical Design Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) | 2026-12-08 |
+| Amperesand | Full Stack Software Engineering Intern | Singapore | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4541145009) | 2026-12-08 |
+| BGE Inc. Campus Recruiting | WEST PALM BEACH, Land/Site Development, Internship | 4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5505712008) | 2026-12-08 |
+| BRPH | Interior Design Intern | Orlando, Florida, United States | [Apply](https://job-boards.greenhouse.io/brph/jobs/4540440009) | 2026-12-08 |
+| BRPH | Interior Design Intern | Atlanta, Georgia, United States | [Apply](https://job-boards.greenhouse.io/brph/jobs/4540467009) | 2026-12-08 |
+| Burgess & Niple | Bridge Design Civil Engineer Co-Op | Indianapolis, IN | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4519479009) | 2026-12-08 |
+| CASETiFY | Marketing Intern (Korea - Seoul) | Seoul, Seoul, South Korea | [Apply](https://job-boards.greenhouse.io/casetify/jobs/6283163004) | 2026-12-08 |
+| CommerceIQ | Product Operations Analyst - Intern | Bengaluru, Karnataka, India | [Apply](https://job-boards.greenhouse.io/commerceiq/jobs/8228267003) | 2026-12-08 |
+| DataCamp | Social Media Growth Intern (Part-time) | Leuven, Belgium | [Apply](https://job-boards.greenhouse.io/datacamp/jobs/8462566) | 2026-12-08 |
+| DV Trading | Accounting Intern - Summer 2027 | Chicago | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4761840005) | 2026-12-08 |
+| Fussball Club Cincinnati LLC (“FC Cincinnati”) | Partnerships Game Day Activation Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8228469003) | 2026-12-08 |
+| Hut 8 | Videographer & Editor, Intern | Miami, FL | [Apply](https://job-boards.greenhouse.io/hut8/jobs/5505566008) | 2026-12-08 |
+| Jensen Hughes | Intern | Mississauga, Ontario, Canada | [Apply](https://job-boards.greenhouse.io/jensenhughes/jobs/5475919008) | 2026-12-08 |
+| KBRA | 2027 Summer Intern - KBRA Credit Profile (PA) | Dresher, Pennsylvania | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971611002) | 2026-12-08 |
+| KBRA | 2027 Summer Intern - Corporate Credit Funds (Chicago) | Chicago, Illinois | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971580002) | 2026-12-08 |
+| KBRA | 2027 Summer Intern - Legal (NY) | New York, New York | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972251002) | 2026-12-08 |
+| KBRA | 2027 Summer Intern - Quantitative Modeling (NY) | New York, New York | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8974231002) | 2026-12-08 |
+| KHAITE | Product Development, Knitwear Intern, Spring 2027 | New York, NY | [Apply](https://job-boards.greenhouse.io/khaite/jobs/5505828008) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Geotechnical Engineering (Summer 2027) | Milwaukee, WI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4531328009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Arlington, VA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532289009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Doylestown, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532273009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Phoenix, Arizona, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4530607009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Detroit, MI | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4540281009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Cincinnati, Ohio, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532893009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Columbus, Ohio, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532610009) | 2026-12-08 |
+| Langan Engineering & Environmental Services | Intern - Landscape Architecture + Planning (Summer 2027) | Philadelphia, PA | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4532000009) | 2026-12-08 |
+| Lucid Motors | Intern, AI Strategy and Governance, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290803007?gh_jid=5290803007) | 2026-12-08 |
+| Lucid Motors | Intern, IT AI Engineering, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007) | 2026-12-08 |
+| Lucid Motors | Intern, Supplier Industrialization Engineer, Summer 2027 | Southfield, MI | [Apply](https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007) | 2026-12-08 |
+| Lucid Motors | Intern, AI Strategy and Value Realization, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007) | 2026-12-08 |
+| Lucid Motors | Supply Chain Intern - Business Operations, Summer 2027 | Southfield, MI | [Apply](https://lucidmotors.com/careers/search/5290872007?gh_jid=5290872007) | 2026-12-08 |
+| Mercury | Software Engineering Intern - Summer 2027 | New York, NY or San Francisco, CA | [Apply](https://job-boards.greenhouse.io/mercury/jobs/6284031004) | 2026-12-08 |
+| Minitab | Marketing Intern- EMEA | Chicago, Illinois, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8228415003) | 2026-12-08 |
+| MongoDB | 2027 - AI and People Transformation Intern, NYC | New York City | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462940) | 2026-12-08 |
+| MongoDB | 2027 - Finance Intern, San Francisco | San Francisco | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462946) | 2026-12-08 |
+| MongoDB | 2027 - Tax Intern, New York City | New York City | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8462947) | 2026-12-08 |
+| Morrison-Maierle | Fire Protection Design Internship | Bend, OR | [Apply](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4541287009) | 2026-12-08 |
+| National Life Insurance Company | Data Science Intern – Summer 2027 | Addison, TX; Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009) | 2026-12-08 |
+| Planet Labs | Intern, Inventory and Procurement Operations | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458233) | 2026-12-08 |
+| Planet Labs | Intern, Spacecraft Systems Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458771) | 2026-12-08 |
+| Planet Labs | Intern, Spacecraft Systems Engineering | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458229) | 2026-12-08 |
 | Qube Research & Technologies | 2027 – Internship, Data Scientist | Hong Kong, Singapore | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8855363002) | 2026-12-08 |
 | Qube Research & Technologies | 2027 – Internship, Quantitative Research (NLP/Deep Learning) | Hong Kong, Singapore | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8975474002) | 2026-12-08 |
+| Samsung Research America Internship | 2027 Summer Intern, Computational Designer | 201 Spear Street, San Francisco, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8975329002) | 2026-12-08 |
+| Samsung Research America Internship | 2027 Summer Intern, Computational Designer, 3D Specialist | 201 Spear Street, San Francisco, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8963051002) | 2026-12-08 |
+| Samsung Semiconductor | Intern, Generative AI Software Engineer | San Diego, California, United States (9868 Scranton) | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) | 2026-12-08 |
+| Scopely | Intern - QA Engineer - Royal Lounge Casino | IN - Bangalore, India | [Apply](https://job-boards.greenhouse.io/scopely/jobs/5448997008?gh_jid=5448997008) | 2026-12-08 |
+| SharkNinja | Spring 2027: Product Development Co-op, Shark (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731368006) | 2026-12-08 |
+| SharkNinja | Spring 2027: Product Development Co-op, Ninja (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731384006) | 2026-12-08 |
+| Sol de Janeiro | Logistics Operations Intern (6-Month Internship) | Paris, France | [Apply](https://job-boards.greenhouse.io/soldejaneiro/jobs/5320199007) | 2026-12-08 |
+| Tactile Medical | Product Marketing Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4539604009) | 2026-12-08 |
+| Temus | Low Code Business Analyst Intern (Jan - May 2027) | Singapore | [Apply](https://job-boards.greenhouse.io/temus/jobs/5473978008) | 2026-12-08 |
+| The LOOMIS Agency | LOOMIS Summer Intern | Dallas, Texas, United States | [Apply](https://job-boards.greenhouse.io/theloomisagency/jobs/4532231009) | 2026-12-08 |
+| Toshiba Global Commerce Solutions - External | Intern - DevOps/Infrastructure Engineer | Guadalajara Office | [Apply](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5320384007) | 2026-12-08 |
 | AccuWeather Careers | Forecasting Intern | State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8456894) | 2026-12-07 |
 | BioMed Realty | Internship – Commercial Real Estate, Cambridge (Summer 2027) | Cambridge, Massachusetts | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734091006) | 2026-12-07 |
 | BioMed Realty | Internship - Finance, Asset Planning & Analysis, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734146006) | 2026-12-07 |
