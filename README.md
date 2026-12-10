@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2601 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-09.
+2627 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-10.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,10 +14,36 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| AEG Worldwide | Spring Intern, Corporate Human Resources and Talent Development | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8971810002) | 2026-12-09 |
+| ALU | ALUIntern - E-Lab Intern | Rwanda | [Apply](https://job-boards.greenhouse.io/alu/jobs/8467729) | 2026-12-09 |
+| ALU | Centre for Entrepreneurship (C4E) - Marketing and Communications Intern | Rwanda | [Apply](https://job-boards.greenhouse.io/alu/jobs/8467732) | 2026-12-09 |
+| Butternut Box | Influencer Marketing Intern | Amsterdam | [Apply](https://job-boards.greenhouse.io/butternutbox/jobs/8978351002) | 2026-12-09 |
+| David Zwirner | Sales Intern | Paris, France | [Apply](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5322184007) | 2026-12-09 |
+| Forward | AI Engineering Intern | Santa Clara | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003) | 2026-12-09 |
+| Forward | Productivity Engineering Intern | Santa Clara | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003) | 2026-12-09 |
+| Forward | Software Engineer Intern, Java – Apps Team | Santa Clara | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003) | 2026-12-09 |
+| Foundation Risk Partners | FRP Summer 2027 Intern | Santa Rosa, California, United States | [Apply](https://job-boards.greenhouse.io/foundationriskpartners/jobs/5321769007) | 2026-12-09 |
+| iCapital | AI - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002) | 2026-12-09 |
+| iCapital | Business Solutions - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002) | 2026-12-09 |
+| iCapital | Post-Investments Technology - Summer 2027 Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002) | 2026-12-09 |
+| Jencap | 2027 Summer Insurance Internship - New York, NY | New York, NY | [Apply](https://job-boards.greenhouse.io/jencapinc/jobs/5321625007) | 2026-12-09 |
+| KBRA | 2027 Summer Intern - Financial Institutions (Chicago) | Chicago, Illinois | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971556002) | 2026-12-09 |
+| Lightmatter | Laser Development Intern – Summer 2027 | Mountain View, CA | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008) | 2026-12-09 |
 | Lucid Motors | Intern, Supply Chain - Summer 2027 | Southfield, MI | [Apply](https://lucidmotors.com/careers/search/5320727007?gh_jid=5320727007) | 2026-12-09 |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007) | 2026-12-09 |
+| Lucid Motors | Intern, Supply Chain - Summer 2027 | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007) | 2026-12-09 |
+| Lucid Motors | Intern, IT Salesforce Engineering, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007) | 2026-12-09 |
 | Samsung Research America Internship | 2027 Summer Intern, ML Research Engineer (AI Agent Security) | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002) | 2026-12-09 |
+| Samsung Research America Internship | 2027 Summer Intern, Wireless Connectivity & AI Incubation Research | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002) | 2026-12-09 |
 | SentinelOne | Financial Planning & Analysis Intern | United States - Remote | [Apply](https://www.sentinelone.com/jobs/?gh_jid=8211062003) | 2026-12-09 |
 | Sila | Intern | Alameda, CA | [Apply](https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183) | 2026-12-09 |
+| The National Football League | 2027 Graduate Summer Intern (NJ) - NFL Films | Mount Laurel, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5483500008) | 2026-12-09 |
+| The National Football League | 2027 Graduate Summer Intern (NY) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5476745008) | 2026-12-09 |
+| The National Football League | 2027 Legal Summer Intern (NY) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5477047008) | 2026-12-09 |
+| The National Football League | 2027 Undergraduate Summer Intern (CA) | Inglewood, California, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5476742008) | 2026-12-09 |
+| The National Football League | 2027 Undergraduate Summer Intern (NJ) - NFL Films | Mount Laurel, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5486980008) | 2026-12-09 |
+| The National Football League | 2027 Undergraduate Summer Intern (NY) | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/nflcareers/jobs/5476696008) | 2026-12-09 |
+| Think Academy US | 2026 Fall Recruiting Intern | San Jose, CA | [Apply](https://job-boards.greenhouse.io/thinkacademyus/jobs/8230032003) | 2026-12-09 |
 | Varda Space Industries | Structures Engineering Internship - Spring 2027 | El Segundo, California, United States | [Apply](https://job-boards.greenhouse.io/vardaspace/jobs/8227114003) | 2026-12-09 |
 | Ambiq Micro, Inc. | Marketing Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469896009) | 2026-12-08 |
 | Ambiq Micro, Inc. | Analog Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) | 2026-12-08 |

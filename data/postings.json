@@ -1,5 +1,110 @@
 [
  {
+  "company": "AEG Worldwide",
+  "title": "Spring Intern, Corporate Human Resources and Talent Development",
+  "location": "Los Angeles, CA",
+  "url": "https://job-boards.greenhouse.io/aegworldwide/jobs/8971810002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "ALU",
+  "title": "ALUIntern - E-Lab Intern",
+  "location": "Rwanda",
+  "url": "https://job-boards.greenhouse.io/alu/jobs/8467729",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "ALU",
+  "title": "Centre for Entrepreneurship (C4E) - Marketing and Communications Intern ",
+  "location": "Rwanda",
+  "url": "https://job-boards.greenhouse.io/alu/jobs/8467732",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Butternut Box",
+  "title": "Influencer Marketing Intern ",
+  "location": "Amsterdam",
+  "url": "https://job-boards.greenhouse.io/butternutbox/jobs/8978351002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "David Zwirner",
+  "title": "Sales Intern",
+  "location": "Paris, France",
+  "url": "https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5322184007",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Forward",
+  "title": "AI Engineering Intern",
+  "location": "Santa Clara",
+  "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Forward",
+  "title": "Productivity Engineering Intern",
+  "location": "Santa Clara",
+  "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Forward",
+  "title": "Software Engineer Intern, Java – Apps Team",
+  "location": "Santa Clara",
+  "url": "https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Foundation Risk Partners",
+  "title": "FRP Summer 2027 Intern",
+  "location": "Santa Rosa, California, United States",
+  "url": "https://job-boards.greenhouse.io/foundationriskpartners/jobs/5321769007",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "iCapital",
+  "title": "AI - Summer 2027 Intern",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "iCapital",
+  "title": "Business Solutions - Summer 2027 Intern",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "iCapital",
+  "title": "Post-Investments Technology - Summer 2027 Intern",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Jencap",
+  "title": "2027 Summer Insurance Internship - New York, NY",
+  "location": "New York, NY",
+  "url": "https://job-boards.greenhouse.io/jencapinc/jobs/5321625007",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "KBRA",
+  "title": "2027 Summer Intern - Financial Institutions (Chicago)",
+  "location": "Chicago, Illinois",
+  "url": "https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971556002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Lightmatter",
+  "title": "Laser Development Intern – Summer 2027",
+  "location": "Mountain View, CA",
+  "url": "https://boards.greenhouse.io/lightmatter/jobs/5506048008?gh_jid=5506048008",
+  "posted": "2026-12-09"
+ },
+ {
   "company": "Lucid Motors",
   "title": "Intern, Supply Chain - Summer 2027 ",
   "location": "Southfield, MI",
@@ -7,10 +112,38 @@
   "posted": "2026-12-09"
  },
  {
+  "company": "Lucid Motors",
+  "title": "Intern, Supply Chain - Summer 2027 ",
+  "location": "Newark, CA",
+  "url": "https://lucidmotors.com/careers/search/5321776007?gh_jid=5321776007",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Intern, Supply Chain - Summer 2027 ",
+  "location": "Phoenix, AZ",
+  "url": "https://lucidmotors.com/careers/search/5321869007?gh_jid=5321869007",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Lucid Motors",
+  "title": "Intern, IT Salesforce Engineering, Summer 2027",
+  "location": "Newark, CA",
+  "url": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+  "posted": "2026-12-09"
+ },
+ {
   "company": "Samsung Research America Internship",
   "title": "2027 Summer Intern, ML Research Engineer (AI Agent Security)",
   "location": "665 Clyde Avenue, Mountain View,  CA, USA",
   "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Samsung Research America Internship",
+  "title": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
+  "location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+  "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
   "posted": "2026-12-09"
  },
  {
@@ -25,6 +158,55 @@
   "title": "Intern",
   "location": "Alameda, CA",
   "url": "https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Graduate Summer Intern (NJ) - NFL Films",
+  "location": "Mount Laurel, New Jersey, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5483500008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Graduate Summer Intern (NY)",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5476745008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Legal Summer Intern (NY)",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5477047008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Undergraduate Summer Intern (CA)",
+  "location": "Inglewood, California, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5476742008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Undergraduate Summer Intern (NJ) - NFL Films",
+  "location": "Mount Laurel, New Jersey, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5486980008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "The National Football League",
+  "title": "2027 Undergraduate Summer Intern (NY) ",
+  "location": "New York, New York, United States",
+  "url": "https://job-boards.greenhouse.io/nflcareers/jobs/5476696008",
+  "posted": "2026-12-09"
+ },
+ {
+  "company": "Think Academy US",
+  "title": "2026 Fall Recruiting Intern ",
+  "location": "San Jose, CA",
+  "url": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8230032003",
   "posted": "2026-12-09"
  },
  {
