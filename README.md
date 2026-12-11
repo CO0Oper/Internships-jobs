@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2627 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-10.
+2667 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-11.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,46 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Appier | IT Specialist Intern, Seoul | Seoul, South Korea | [Apply](https://job-boards.greenhouse.io/appier/jobs/8475752) | 2026-12-11 |
+| EquipmentShare | Intern: Vendor Management Administrator | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8443848) | 2026-12-11 |
+| Lucid Motors | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | 2026-12-11 |
+| Planet Labs | Intern, Software Engineer - Enterprise AI | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | 2026-12-11 |
+| Think Academy US | Recruiting Intern | Remote | [Apply](https://job-boards.greenhouse.io/thinkacademyus/jobs/8232233003) | 2026-12-11 |
+| Apex Companies | Engineering Internship (Spring/Summer 2027) | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5507879008) | 2026-12-10 |
+| Asana | Software Engineer Intern | Vancouver, BC | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | 2026-12-10 |
+| Asana | Software Engineer Intern | Warsaw | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | 2026-12-10 |
+| Asana | Software Engineer Intern | Reykjavík | [Apply](https://www.asana.com/jobs/apply/8443434?gh_jid=8443434) | 2026-12-10 |
+| Celonis | Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern | New York, US, New York | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003) | 2026-12-10 |
+| Dropbox | Global Collections Analyst Intern | Remote - Ireland | [Apply](https://jobs.dropbox.com/listing/8471857?gh_jid=8471857) | 2026-12-10 |
+| Formlabs | Marketing Events Logistics Intern (Winter/Spring 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8439195/apply/?gh_jid=8439195) | 2026-12-10 |
+| Fussball Club Cincinnati LLC (“FC Cincinnati”) | Human Resource Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8231743003) | 2026-12-10 |
+| Legend Biotech US | Commercial Intern | Bridgewater, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762544005) | 2026-12-10 |
+| Legend Biotech US | Corporate IT Intern | Bridgewater, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762629005) | 2026-12-10 |
+| Legend Biotech US | Data Science, Omics Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762567005) | 2026-12-10 |
+| Legend Biotech US | Master Data Management & Governance Intern | Raritan, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762592005) | 2026-12-10 |
+| Legend Biotech US | Novel CAR Design Intern | Philadelphia, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762558005) | 2026-12-10 |
+| Legend Biotech US | Process Data Analyst Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762662005) | 2026-12-10 |
+| Legend Biotech US | Research Intern | Philadelphia, Pennsylvania, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762659005) | 2026-12-10 |
+| Legend Biotech US | SAP Validation Intern | Bridgewater, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762635005) | 2026-12-10 |
+| Legend Biotech US | Science Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762649005) | 2026-12-10 |
+| Legend Biotech US | Security Operations Center (SOC) Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762587005) | 2026-12-10 |
+| Legend Biotech US | Translational Data Science Intern | Somerset, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/legendcareers/jobs/4762580005) | 2026-12-10 |
+| Lyell Immunopharma | Research Intern - part time | South San Francisco, California, United States | [Apply](https://job-boards.greenhouse.io/lyellimmunopharma/jobs/8230154003) | 2026-12-10 |
+| Major League Baseball | Intern, Operations | Vero Beach, Florida | [Apply](https://www.mlb.com/careers/jobs/league?gh_jid=8470643) | 2026-12-10 |
+| Olsson | Civil Engineering Internship- Site Design | Norfolk, NE | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5464364008) | 2026-12-10 |
+| Pantheon Ventures Careers | Client Solutions Intern | Singapore | [Apply](https://job-boards.greenhouse.io/pantheonpublic/jobs/8981186002) | 2026-12-10 |
+| Planet Labs | Intern, Content Marketing (Customer Storytelling) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460727) | 2026-12-10 |
+| Planet Labs | Intern, Finance & Accounting | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458747) | 2026-12-10 |
+| Planet Labs | Intern, Financial Planning & Analysis | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460730) | 2026-12-10 |
+| Re:Build Manufacturing | Wire Harness Design Engineer Co-Op (Spring-Summer 2027) | Rochester, NY | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4761697005) | 2026-12-10 |
+| Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002) | 2026-12-10 |
+| Scopely | Intern - Art | IN - Bangalore, India | [Apply](https://job-boards.greenhouse.io/scopely/jobs/5495176008?gh_jid=5495176008) | 2026-12-10 |
+| SpaceX | Summer 2027 Internship/Co-op | Flexible - Any SpaceX Site | [Apply](https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002) | 2026-12-10 |
+| Spin Careers | Automation Intern | Monterrey, MX | [Apply](https://job-boards.greenhouse.io/spin/jobs/4749195005) | 2026-12-10 |
+| Tactile Medical | Integration Engineer Intern | Minneapolis, Minnesota | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009) | 2026-12-10 |
+| Via | Student Position - Legal Operations Internship | Tel Aviv | [Apply](https://job-boards.greenhouse.io/via/jobs/8980546002) | 2026-12-10 |
+| Walden Security | Human Resources Intern (FSD) - Chattanooga, TN - Spring 2027 | Corporate Office | [Apply](https://job-boards.greenhouse.io/waldensecurity/jobs/5323195007) | 2026-12-10 |
+| Workato | Intern, Product Management | Singapore | [Apply](https://www.workato.com/careers?gh_jid=8971856002#open-roles) | 2026-12-10 |
 | AEG Worldwide | Spring Intern, Corporate Human Resources and Talent Development | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8971810002) | 2026-12-09 |
 | ALU | ALUIntern - E-Lab Intern | Rwanda | [Apply](https://job-boards.greenhouse.io/alu/jobs/8467729) | 2026-12-09 |
 | ALU | Centre for Entrepreneurship (C4E) - Marketing and Communications Intern | Rwanda | [Apply](https://job-boards.greenhouse.io/alu/jobs/8467732) | 2026-12-09 |
