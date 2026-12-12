@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2667 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-11.
+2705 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-12.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,11 +14,49 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Harbinger Motors Inc. | Intern, Zonal Control Modules | Garden Grove, CA | [Apply](https://job-boards.greenhouse.io/harbingermotors/jobs/5277649007) | 2026-12-12 |
+| AlayaCare | Intern - Fullstack Developer (Python - Summer 2027) | Montréal, Quebec, Canada | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | 2026-12-11 |
 | Appier | IT Specialist Intern, Seoul | Seoul, South Korea | [Apply](https://job-boards.greenhouse.io/appier/jobs/8475752) | 2026-12-11 |
+| ATOMS Careers page | Electrical Engineering Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980583002) | 2026-12-11 |
+| ATOMS Careers page | Industrial Engineering Intern - Operations & Process Excellence | Nova Lima, BRA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982037002) | 2026-12-11 |
+| ATOMS Careers page | Manufacturing Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980571002) | 2026-12-11 |
+| ATOMS Careers page | MBA Technical Strategy and Operations Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980589002) | 2026-12-11 |
+| ATOMS Careers page | MBA Technical Strategy and Operations Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980509002) | 2026-12-11 |
+| ATOMS Careers page | Mechanical Engineering & Technical Documentation Intern - Hardware Systems | Nova Lima, Brazil | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982043002) | 2026-12-11 |
+| ATOMS Careers page | Operations Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8980717002) | 2026-12-11 |
+| ATOMS Careers page | Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics | Nova Lima, BRA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982040002) | 2026-12-11 |
+| ATOMS Careers page | AI Research Intern (BS/MS) | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982023002) | 2026-12-11 |
+| ATOMS Careers page | AI Research Intern (PhD) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8982022002) | 2026-12-11 |
+| Celonis | Intern Online Training Translation (Spanish & French speaking) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003) | 2026-12-11 |
+| Center for Strategic and International Studies, Inc. | Spring Intern, Renewing American Innovation | Washington, D.C. | [Apply](https://job-boards.greenhouse.io/centerforstrategicandinternationalstudiesinc/jobs/4544613009) | 2026-12-11 |
 | EquipmentShare | Intern: Vendor Management Administrator | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8443848) | 2026-12-11 |
+| EquipmentShare | Intern: Mechanical Design | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8384286) | 2026-12-11 |
+| Eulerity | Web Development Engineer Intern | New York, New York | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4735861006) | 2026-12-11 |
+| Formlabs | Industrial Design Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8474744/apply/?gh_jid=8474744) | 2026-12-11 |
+| General Proximity | Research Associate Intern, Assay Development & Cell Biology | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/generalproximity/jobs/6290542004) | 2026-12-11 |
+| Genius Sports | Summer Engineering Internship 2027 | New York, New York, United States | [Apply](https://boards.greenhouse.io/geniussports/jobs/7988854003?gh_jid=7988854003) | 2026-12-11 |
+| Guidepoint | Client Service Intern | Singapore | [Apply](https://job-boards.greenhouse.io/guidepoint/jobs/8973933002) | 2026-12-11 |
+| KBRA | 2027 Intern - CMBS (London) | London, United Kingdom | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002) | 2026-12-11 |
+| KBRA | 2027 Intern - Corporates / Project Finance & Infrastructure (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972133002) | 2026-12-11 |
+| KBRA | 2027 Intern - Financial Institutions (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972138002) | 2026-12-11 |
+| KBRA | 2027 Summer Intern - Financial Institutions (Maryland) | Frederick, Maryland, United States | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8949044002) | 2026-12-11 |
+| KBRA | 2027 Intern - Finance (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8965530002) | 2026-12-11 |
 | Lucid Motors | Intern, ADAS Product Benchmarking & Analytics, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007) | 2026-12-11 |
+| MetOx International, Inc. | Mechanical Engineering Co-Op/Intern (Summer & Fall 2027) | Houston, TX | [Apply](https://job-boards.greenhouse.io/metoxinternationalinc/jobs/5508849008) | 2026-12-11 |
 | Planet Labs | Intern, Software Engineer - Enterprise AI | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448489) | 2026-12-11 |
+| Planet Labs | Intern, Finance & Accounting | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458238) | 2026-12-11 |
+| Planet Labs | Intern, Space Operations - Collection Planning | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458225) | 2026-12-11 |
+| Pronto | Industrial Engineering Intern - Operations & Process Excellence | Nova Lima, Brazil | [Apply](https://job-boards.greenhouse.io/pronto/jobs/8982036002) | 2026-12-11 |
+| Pronto | Mechanical Engineering & Technical Documentation Intern - Hardware Systems | Nova Lima, Brazil | [Apply](https://job-boards.greenhouse.io/pronto/jobs/8982042002) | 2026-12-11 |
+| Pronto | Robotics & Autonomous Systems Intern - AHS Operations & Diagnostics | Nova Lima, Brazil | [Apply](https://job-boards.greenhouse.io/pronto/jobs/8982039002) | 2026-12-11 |
+| Redwood Materials | Power Systems Intern | San Francisco, California, United States | [Apply](https://boards.greenhouse.io/redwoodmaterials/jobs/6285969004?gh_jid=6285969004) | 2026-12-11 |
+| Robinhood | Financial Reporting Intern (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | 2026-12-11 |
+| Rocket Lab Corporation | Flight Software Intern Summer 2027 | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) | 2026-12-11 |
+| Secretariat | Intern, Engineering Sciences (Summer 2027) | Washington, District of Columbia, United States | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4546944009) | 2026-12-11 |
 | Think Academy US | Recruiting Intern | Remote | [Apply](https://job-boards.greenhouse.io/thinkacademyus/jobs/8232233003) | 2026-12-11 |
+| Truveta | ML PhD Intern - LLMs & Generative AI | Seattle, WA | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6290567004) | 2026-12-11 |
+| Ursa Major | 2027 Summer Accounting Intern | Berthoud, Colorado | [Apply](https://ursamajor.com/careers/?gh_jid=4763137005) | 2026-12-11 |
+| Woolpert | Urban Planning & Design Intern (Summer 2027) | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/woolpert/jobs/4507306009) | 2026-12-11 |
 | Apex Companies | Engineering Internship (Spring/Summer 2027) | Boise, ID | [Apply](https://job-boards.greenhouse.io/apexcompanies/jobs/5507879008) | 2026-12-10 |
 | Asana | Software Engineer Intern | Vancouver, BC | [Apply](https://www.asana.com/jobs/apply/8443370?gh_jid=8443370) | 2026-12-10 |
 | Asana | Software Engineer Intern | Warsaw | [Apply](https://www.asana.com/jobs/apply/8443383?gh_jid=8443383) | 2026-12-10 |
