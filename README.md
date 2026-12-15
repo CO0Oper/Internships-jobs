@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2705 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-14.
+2727 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-15.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,27 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| GoFundMe | Product Design Intern (2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | 2026-12-15 |
+| A24 | Publicity Intern (Remote) | Remote | [Apply](https://job-boards.greenhouse.io/a24/jobs/8485745) | 2026-12-14 |
+| Amperesand | Quality Engineering Internship Spring 2027 | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4548479009) | 2026-12-14 |
+| Anduril Industries | 2027 Operational Support Specialist Intern | Quincy, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) | 2026-12-14 |
+| BioMed Realty | Internship - Marketing Communications, San Diego (Summer 2027) | San Diego, CA | [Apply](https://job-boards.greenhouse.io/biomedrealty/jobs/4734857006) | 2026-12-14 |
+| Cardata | People & Culture Coordinator (Internship) | Canada - Remote | [Apply](https://job-boards.greenhouse.io/cardata/jobs/4551578009) | 2026-12-14 |
+| Celonis | Graduated Internship Global Customer Transformation (12 months) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003) | 2026-12-14 |
+| Figure | Systems Integration Engineer Intern [Winter 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736285006) | 2026-12-14 |
+| HP Hood | Research & Development 2027 Summer Internship (Scientist Team) | Wilmington, MA | [Apply](https://job-boards.greenhouse.io/hoodhp/jobs/5506584008) | 2026-12-14 |
+| Human Rights Watch | Development & Outreach Department Intern | London, England, United Kingdom | [Apply](https://job-boards.greenhouse.io/humanrightswatch/jobs/8985324002) | 2026-12-14 |
+| impact.com | Fraud Prevention Intern | Cape Town | [Apply](https://job-boards.greenhouse.io/impact/jobs/8934593002) | 2026-12-14 |
+| KBRA | 2027 Intern - Corporate Assessment (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985179002) | 2026-12-14 |
+| Landor | Music Production & Sound Design Intern (m/w/d) | Munich | [Apply](https://job-boards.greenhouse.io/landor/jobs/8484634) | 2026-12-14 |
+| Langan Engineering & Environmental Services | Intern/Co-op – Landscape Architecture + Planning (Summer 2027) | Tampa, Florida, United States | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4544856009) | 2026-12-14 |
+| Orennia | Analytics Intern | Calgary Headquarters | [Apply](https://boards.greenhouse.io/orennia/jobs/5510007008?gh_jid=5510007008) | 2026-12-14 |
+| Point72 | Macro Data Analyst Internship | London, UK | [Apply](https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002) | 2026-12-14 |
+| Schonfeld | 2027 LATAM Investment Analyst Intern | São Paulo, Brazil | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8485266) | 2026-12-14 |
+| SharkNinja | APAC NPD Commercial Readiness Co-Op Spring 2027 | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4736226006) | 2026-12-14 |
+| Southern Poverty Law Center | Intern, Justice, Equity, Diversity & Inclusion - JEDI (Summer 2027) | Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C. | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8985982002) | 2026-12-14 |
+| Two Six Technologies | Summer Research Intern | Arlington, Virginia | [Apply](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6288562004) | 2026-12-14 |
+| WPP Media | WPP Media Graduate Internship: Performance and Programmatic | Beirut, Lebanon | [Apply](https://job-boards.greenhouse.io/wppmedia/jobs/5509664008) | 2026-12-14 |
 | Harbinger Motors Inc. | Intern, Zonal Control Modules | Garden Grove, CA | [Apply](https://job-boards.greenhouse.io/harbingermotors/jobs/5277649007) | 2026-12-12 |
 | AlayaCare | Intern - Fullstack Developer (Python - Summer 2027) | Montréal, Quebec, Canada | [Apply](https://alayacare.com/open-positions?gh_jid=8982651002) | 2026-12-11 |
 | Appier | IT Specialist Intern, Seoul | Seoul, South Korea | [Apply](https://job-boards.greenhouse.io/appier/jobs/8475752) | 2026-12-11 |
@@ -53,6 +74,7 @@ Open an issue or PR.
 | Robinhood | Financial Reporting Intern (Summer 2027) | Menlo Park, CA | [Apply](https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675) | 2026-12-11 |
 | Rocket Lab Corporation | Flight Software Intern Summer 2027 | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8232634003) | 2026-12-11 |
 | Secretariat | Intern, Engineering Sciences (Summer 2027) | Washington, District of Columbia, United States | [Apply](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4546944009) | 2026-12-11 |
+| SharkNinja | Social /Shark Social Studio Co-op Spring 2027 (January to June 2027) | CA - Irvine | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4735290006) | 2026-12-11 |
 | Think Academy US | Recruiting Intern | Remote | [Apply](https://job-boards.greenhouse.io/thinkacademyus/jobs/8232233003) | 2026-12-11 |
 | Truveta | ML PhD Intern - LLMs & Generative AI | Seattle, WA | [Apply](https://job-boards.greenhouse.io/truveta/jobs/6290567004) | 2026-12-11 |
 | Ursa Major | 2027 Summer Accounting Intern | Berthoud, Colorado | [Apply](https://ursamajor.com/careers/?gh_jid=4763137005) | 2026-12-11 |
