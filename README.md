@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2727 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-15.
+2770 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-16.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,7 +14,50 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Ambiq Micro, Inc. | Validation Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | 2026-12-16 |
+| Appier | Creative Content Intern | Taipei, Taiwan | [Apply](https://job-boards.greenhouse.io/appier/jobs/8491017) | 2026-12-16 |
+| Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | 2026-12-16 |
+| Trove Brands | Mechanical Engineering Intern | Lehi, UT | [Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4555596009) | 2026-12-16 |
+| Agoda | [Summer Internship 2027] People Services Intern | Bangkok, Thailand | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8475767) | 2026-12-15 |
+| Anduril Industries | 2027 Program Manager Intern | Honolulu, Hawaii, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | 2026-12-15 |
+| Braze | People Relations Intern | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8476726) | 2026-12-15 |
+| Cartesian Systems | Applied ML/CS PhD Internship (3-6 months) | Cambridge, MA | [Apply](https://job-boards.greenhouse.io/cartesiansystems/jobs/4525981009) | 2026-12-15 |
+| Clarity Innovations | VR/RE Engineer Intern | Herndon, VA | [Apply](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007) | 2026-12-15 |
+| Corcept Therapeutics | Clinical Operations Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292418004) | 2026-12-15 |
+| Corcept Therapeutics | HEOR & RWE (Market Access) Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290529004) | 2026-12-15 |
+| Corcept Therapeutics | Development Operations Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290290004) | 2026-12-15 |
+| Corcept Therapeutics | Biometrics Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292397004) | 2026-12-15 |
+| Corcept Therapeutics | Biostatistics Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6288667004) | 2026-12-15 |
+| Corcept Therapeutics | Clinical Development (Neurology) Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290510004) | 2026-12-15 |
+| Corcept Therapeutics | Clinical Development (Oncology) Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290524004) | 2026-12-15 |
+| Corcept Therapeutics | Clinical Trial Safety Operations Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290456004) | 2026-12-15 |
+| Corcept Therapeutics | Corporate Communications Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290192004) | 2026-12-15 |
+| Corcept Therapeutics | Emerging Markets Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290296004) | 2026-12-15 |
+| Corcept Therapeutics | Legal & IP Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290792004) | 2026-12-15 |
+| Corcept Therapeutics | Oncology Data Strategy, Digital & Infrastructure Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290315004) | 2026-12-15 |
+| Corcept Therapeutics | Pipeline & Portfolio Market Planning Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290436004) | 2026-12-15 |
+| Corcept Therapeutics | Quality Assurance Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290445004) | 2026-12-15 |
+| Corcept Therapeutics | Regulatory Affairs Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290847004) | 2026-12-15 |
+| Corcept Therapeutics | Data Science & Engineering Intern (Market Planning & Operations) | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6290310004) | 2026-12-15 |
+| Corcept Therapeutics | Oncology Medical Affairs Intern | Redwood City, California, United States | [Apply](https://www.corcept.com/careers/current-opportunities/?gh_jid=6292401004) | 2026-12-15 |
+| Fictiv | Associate TPM (Intern) | Guangzhou, China Office | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8986390002) | 2026-12-15 |
+| Geotab | Solutions Engineering Intern - Madrid | Madrid, Spain - Spain | [Apply](https://job-boards.greenhouse.io/geotab/jobs/5462482008) | 2026-12-15 |
 | GoFundMe | Product Design Intern (2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380503) | 2026-12-15 |
+| Home Market Foods | R&D Co-Op Food Technologist | Norwood, MA | [Apply](https://job-boards.greenhouse.io/homemarketfoods/jobs/5327711007) | 2026-12-15 |
+| Instacart | Machine Learning Engineer, PhD Intern | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8487902) | 2026-12-15 |
+| Instacart | Machine Learning PhD Intern, Economics | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8487972) | 2026-12-15 |
+| Jenni Kayne | Winter/Spring Social Media Intern - Oak Essentials | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/jennikayne/jobs/6292880004) | 2026-12-15 |
+| KBRA | 2027 Intern - Funds (London) | London, United Kingdom | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972224002) | 2026-12-15 |
+| KBRA | 2027 Intern - Funds (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8986063002) | 2026-12-15 |
+| Olsson | Student Internship - Geotechnical | Fayetteville, AR | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5504228008) | 2026-12-15 |
+| Olsson | Student Internship - Telecommunications AutoCAD Drafting | Lincoln, NE; North Kansas City, MO; Overland Park, KS | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5511612008) | 2026-12-15 |
+| Olsson | Civil Engineering Internship - Rail Traffic | Irvine, CA | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5511437008) | 2026-12-15 |
+| Olympus Property | Spring 2027 High School Internship: Leasing Consultant - Phoenix, Arizona | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/olympusproperty/jobs/8236463003) | 2026-12-15 |
+| Olympus Property | Spring 2027 High School Internship: Make Ready/Maintenance Technician - Phoenix, Arizona | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/olympusproperty/jobs/8236465003) | 2026-12-15 |
+| OpenFX | LATAM Market Intelligence Intern | Miami, Florida, United States | [Apply](https://job-boards.greenhouse.io/openfx/jobs/5512200008) | 2026-12-15 |
+| Oscar Health | Technical Product Manager Intern | New York, New York, United States | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484122) | 2026-12-15 |
+| Re:Build Manufacturing | High School Intern – Welding & Fabrication | Rochester, NY | [Apply](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764449005) | 2026-12-15 |
+| Samsung Research America Internship | 2027 Summer Intern, Open Innovation, Visual Display Partnerships | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981435002) | 2026-12-15 |
 | A24 | Publicity Intern (Remote) | Remote | [Apply](https://job-boards.greenhouse.io/a24/jobs/8485745) | 2026-12-14 |
 | Amperesand | Quality Engineering Internship Spring 2027 | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4548479009) | 2026-12-14 |
 | Anduril Industries | 2027 Operational Support Specialist Intern | Quincy, Massachusetts, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5291693007?gh_jid=5291693007) | 2026-12-14 |
