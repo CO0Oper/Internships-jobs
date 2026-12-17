@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2770 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-16.
+2812 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-17.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,10 +14,52 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Amperesand | Reliability Engineering Internship Spring 2027 | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | 2026-12-17 |
+| Hudl | Sales Intern | Lincoln, NE, United States | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) | 2026-12-17 |
+| Lucid Motors | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) | 2026-12-17 |
+| Lucid Motors | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | 2026-12-17 |
 | Ambiq Micro, Inc. | Validation Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | 2026-12-16 |
+| AMOREPACIFIC US, INC | LANEIGE Social Media Marketing Intern | New York NY | [Apply](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) | 2026-12-16 |
+| Anduril Industries | 2027 Product Sourcing Engineer Intern | Bellevue, Washington, United States; Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) | 2026-12-16 |
+| Anduril Industries | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007) | 2026-12-16 |
 | Appier | Creative Content Intern | Taipei, Taiwan | [Apply](https://job-boards.greenhouse.io/appier/jobs/8491017) | 2026-12-16 |
+| Celonis | Talent Acquisition Coordinator Graduated Internship (12 months) | Madrid, Spain | [Apply](https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003) | 2026-12-16 |
+| David Zwirner | Operations Intern | London, UK | [Apply](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5329186007) | 2026-12-16 |
+| EquipmentShare | Intern: Shop Technician (Mechanic) (Pump, Power & HVAC) | San Antonio, TX (Advanced Solutions) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8415222) | 2026-12-16 |
+| FanDuel | Canada Research & Insights Co-Op - Winter/Summer 2027 | Toronto Downtown Office | [Apply](https://www.fanduel.careers/open-positions?gh_jid=8496320) | 2026-12-16 |
+| Figure | Embedded Software Engineering Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736969006) | 2026-12-16 |
+| Figure | Developer Productivity Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) | 2026-12-16 |
+| Figure | Middleware Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) | 2026-12-16 |
+| Figure | Test Automation Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | 2026-12-16 |
+| Home Market Foods | R&D Co-Op Food Technologist | Norwood, MA | [Apply](https://job-boards.greenhouse.io/homemarketfoods/jobs/5327705007) | 2026-12-16 |
+| Instacart | Data Science PhD Intern | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8488275) | 2026-12-16 |
+| LeoLabs, Inc. | Legal and HR Operations Co-Op (High School Summer Opportunity) | Chantilly, VA | [Apply](https://job-boards.greenhouse.io/leolabsinc/jobs/4556596009) | 2026-12-16 |
+| LeoLabs, Inc. | Legal Operations Specialist - Intern | Chantilly, VA | [Apply](https://job-boards.greenhouse.io/leolabsinc/jobs/4556524009) | 2026-12-16 |
 | Lucid Motors | Intern, IT Applications Engineering, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290760007?gh_jid=5290760007) | 2026-12-16 |
+| Lucid Motors | Indirect Procurement Intern | Amsterdam, NH | [Apply](https://lucidmotors.com/careers/search/5327138007?gh_jid=5327138007) | 2026-12-16 |
+| M Booth | Winter/Spring Intern, Corporate Affairs | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8989103002) | 2026-12-16 |
+| Minitab | Social Media Intern | Chicago, Illinois, United States | [Apply](https://job-boards.greenhouse.io/minitab/jobs/8222264003) | 2026-12-16 |
+| National Life Insurance Company | Actuarial Systems Intern - Summer 2027 | Addison, TX; Montpelier, VT | [Apply](https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4556489009) | 2026-12-16 |
+| Olsson | Quality Assurance/Commissioning Student Internship | Pampa, TX | [Apply](https://job-boards.greenhouse.io/olsson/jobs/5512567008) | 2026-12-16 |
+| Planet Labs | Intern, Communications | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458370) | 2026-12-16 |
+| Planet Labs | Intern, Machine Learning & AI | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458657) | 2026-12-16 |
+| Quantum Space | Mechanical Engineering Intern (Spring 2027) | Tulsa, OK | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009) | 2026-12-16 |
+| Samsung Research America Internship | 2027 Summer Intern, Tech Incubation & Acceleration | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8981580002) | 2026-12-16 |
+| Samsung Research America Internship | 2027 Summer Intern, Speech Research (ASR Interpretability) | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002) | 2026-12-16 |
+| Samsung Research America Internship | 2027 Summer Intern, Speech Research (Voice Isolation) | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983715002) | 2026-12-16 |
+| TerraPower LLC. | AI Developer Intern | Bellevue, WA | [Apply](https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009) | 2026-12-16 |
 | Trove Brands | Mechanical Engineering Intern | Lehi, UT | [Apply](https://job-boards.greenhouse.io/trovebrands/jobs/4555596009) | 2026-12-16 |
+| Truecaller | Employer Branding & Talent Acquisition Intern | Sweden | [Apply](https://job-boards.greenhouse.io/truecaller/jobs/8494841) | 2026-12-16 |
+| Vulcan Elements | MBA Intern | Research Triangle Park, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510802008) | 2026-12-16 |
+| Vulcan Elements | Graduate Intern - Metallization | Research Triangle Park, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510795008) | 2026-12-16 |
+| Vulcan Elements | Instructional Design Intern | Benson, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5500266008) | 2026-12-16 |
+| Vulcan Elements | Engineering Intern | Benson, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5503051008) | 2026-12-16 |
+| Vulcan Elements | Environmental, Health, and Safety Intern | Benson, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5500392008) | 2026-12-16 |
+| Vulcan Elements | Materials Analysis Engineering Intern | Research Triangle Park, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510782008) | 2026-12-16 |
+| Vulcan Elements | MBA Intern | Research Triangle Park, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5502998008) | 2026-12-16 |
+| Vulcan Elements | SCADA/HMI Engineering Intern | Benson, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5507034008) | 2026-12-16 |
+| Vulcan Elements | Materials & Process Intern | Research Triangle Park, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5510791008) | 2026-12-16 |
+| Wolt - English | Software Engineering Summer Internship 2027 (Helsinki) | Helsinki, Finland | [Apply](https://job-boards.greenhouse.io/wolt/jobs/8414461) | 2026-12-16 |
 | Agoda | [Summer Internship 2027] People Services Intern | Bangkok, Thailand | [Apply](https://job-boards.greenhouse.io/agoda/jobs/8475767) | 2026-12-15 |
 | Anduril Industries | 2027 Program Manager Intern | Honolulu, Hawaii, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007) | 2026-12-15 |
 | Braze | People Relations Intern | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8476726) | 2026-12-15 |
