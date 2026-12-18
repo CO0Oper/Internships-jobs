@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2812 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-17.
+2850 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-18.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,10 +14,48 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Planet Labs | Intern, Electrical Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | 2026-12-18 |
 | Amperesand | Reliability Engineering Internship Spring 2027 | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | 2026-12-17 |
+| Arcesium | Corporate Marketing Intern | New York | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | NASHVILLE - Land/Site Development, Internship | Nashville, Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514037008) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | NORTH AUSTIN - Transportation, Internship | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514086008) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | RALEIGH - Land/Site Development, Internship | 5438 Wade Park Boulevard, Suite 420, Raleigh, North Carolina 27607 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514097008) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | ATLANTA - Land/Site Development, Internship | 245 TownPark Drive, Suite 470, Kennesaw, Georgia 30144 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5513532008) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | North Austin - Land/Site Development, Internship | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514053008) | 2026-12-17 |
+| BGE Inc. Campus Recruiting | NORTH AUSTIN - Public Works, Internship | 101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514070008) | 2026-12-17 |
+| Brunswick Group | Internship, Brussels | Brussels, Brussels Hoofstedelijk Gewest, Belgium | [Apply](https://job-boards.greenhouse.io/brunswickgroup/jobs/8951925002) | 2026-12-17 |
+| Element Biosciences | Inside Sales Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293630004) | 2026-12-17 |
+| ENSCO, Inc. | Marketing & Communications Intern | Vienna, Virginia, United States | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5512806008) | 2026-12-17 |
+| Fever | Candlelight Intern - Vancouver | Vancouver | [Apply](https://job-boards.eu.greenhouse.io/feverup/jobs/5083258101) | 2026-12-17 |
+| Fever | Candlelight Production Intern - Vancouver | Vancouver | [Apply](https://job-boards.eu.greenhouse.io/feverup/jobs/5083295101) | 2026-12-17 |
 | Hudl | Sales Intern | Lincoln, NE, United States | [Apply](https://job-boards.greenhouse.io/hudl/jobs/8487381) | 2026-12-17 |
+| InterSystems | Government Affairs Intern | Boston, MA | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237331003) | 2026-12-17 |
+| InterSystems | Sales Operations Intern | Boston, MA | [Apply](https://job-boards.greenhouse.io/intersystems/jobs/8237330003) | 2026-12-17 |
+| ITS Logistics, LLC | Talent Acquisition Intern - Liberty (West Center) | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/itslogisticsllc/jobs/5513844008) | 2026-12-17 |
 | Lucid Motors | Intern, Associate HR Systems Functional Analyst, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290762007?gh_jid=5290762007) | 2026-12-17 |
 | Lucid Motors | Intern, IT Strategy Analyst, Summer 2027 | Newark, CA | [Apply](https://lucidmotors.com/careers/search/5290756007?gh_jid=5290756007) | 2026-12-17 |
+| Major League Baseball | JRTC Intern, Marketing, Retail & Athletic Operations | Vero Beach, Florida | [Apply](https://www.mlb.com/careers/jobs/league?gh_jid=8498461) | 2026-12-17 |
+| MongoDB | 2027 - Legal Intern, Dublin | Dublin | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8313416) | 2026-12-17 |
+| Planet Labs | Intern, Employee Experience | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458605) | 2026-12-17 |
+| Planet Labs | Intern, Geometric Software Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458485) | 2026-12-17 |
+| Planet Labs | Intern, GTM Business Systems & Automation | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8448331) | 2026-12-17 |
+| Planet Labs | Intern, Human Resources & Tech Enablement | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460762) | 2026-12-17 |
+| Planet Labs | Intern, Radiometry Software Engineering - Calibration & Validation | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8496900) | 2026-12-17 |
+| Planet Labs | Intern, Edge AI | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458821) | 2026-12-17 |
+| Planet Labs | Intern, Talent Management & Career Growth | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460869) | 2026-12-17 |
+| Planet Labs | Intern, Total Rewards | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8460944) | 2026-12-17 |
+| Prophet | Software Engineer Intern — AI Foundry & Digital Growth | New York | [Apply](https://job-boards.greenhouse.io/prophet/jobs/4765482005) | 2026-12-17 |
+| Schonfeld | 2027 Equity Middle Office Operations Intern | Greenwich, Connecticut, United States | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498226) | 2026-12-17 |
+| Schonfeld | 2027 Quantitative Research Intern | Greenwich, Connecticut, United States | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498386) | 2026-12-17 |
+| Schonfeld | 2027 Software Engineering Intern | Greenwich, Connecticut, United States | [Apply](https://job-boards.greenhouse.io/schonfeld/jobs/8498389) | 2026-12-17 |
+| Scout Motors | Kettering Co-Op, Engineering | Novi, Michigan, United States | [Apply](https://job-boards.greenhouse.io/scoutmotors/jobs/5330065007) | 2026-12-17 |
+| SharkNinja | Spring 2027: Social Content Studio Co-op (January to June) | CA - Irvine | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733336006) | 2026-12-17 |
+| SharkNinja | Spring 2027: Social Media & Content Intern (January to June) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4733331006) | 2026-12-17 |
+| Stripe | Finance & Strategy Intern | San Francisco, New York | [Apply](https://stripe.com/jobs/search?gh_jid=8496305) | 2026-12-17 |
+| The New York Times | Cybersecurity Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4765079005) | 2026-12-17 |
+| Veterinary Emergency Group (VEG) | Summer Business Intern | VEG Headquarters, White Plains, NY | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6284170004?gh_jid=6284170004) | 2026-12-17 |
+| Vulcan Elements | Controls Engineering Intern | Benson, North Carolina | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008) | 2026-12-17 |
+| Vulcan Elements | Sustainability Intern | Benson, NC | [Apply](https://job-boards.greenhouse.io/vulcanelements/jobs/5500382008) | 2026-12-17 |
 | Ambiq Micro, Inc. | Validation Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469618009) | 2026-12-16 |
 | AMOREPACIFIC US, INC | LANEIGE Social Media Marketing Intern | New York NY | [Apply](https://job-boards.greenhouse.io/amorepacificusinc/jobs/4556337009) | 2026-12-16 |
 | Anduril Industries | 2027 Product Sourcing Engineer Intern | Bellevue, Washington, United States; Costa Mesa, California, United States | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5296461007?gh_jid=5296461007) | 2026-12-16 |
