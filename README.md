@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2850 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-18.
+2913 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-19.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,7 +14,61 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | 2026-12-19 |
+| Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) | 2026-12-19 |
+| Southern Poverty Law Center | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) | 2026-12-19 |
+| Ambiq Micro, Inc. | MCU Software Security Summer Intern | Austin, Texas, United States | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469944009) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | DALLAS - Transportation, Internship | 2200 Ross Ave, Suite 2550, Dallas, TX 75201 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515450008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | TAMPA - Transportation, Internship | 5426 Bay Center Dr., Suite 100, Tampa, Florida 33609 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514965008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FORT WORTH - Construction Management, Internship | 777 Main St., Suite 1900, Fort Worth, Texas 76102 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515282008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FORT WORTH - Public Works, Internship | 777 Main St., Suite 1900, Fort Worth, Texas 76102 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515326008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FORT WORTH - Survey, Internship | 777 Main St., Suite 1900, Fort Worth, Texas 76102 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515348008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FRISCO - Land Development, Internship | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515492008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FRISCO - Land/Site Development, Internship | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515547008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | FRISCO - Transportation, Internship | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515422008) | 2026-12-18 |
+| BGE Inc. Campus Recruiting | HOUSTON - Construction Management, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5515641008) | 2026-12-18 |
+| Braze | Application Security Intern | New York City | [Apply](https://job-boards.greenhouse.io/braze/jobs/8494675) | 2026-12-18 |
+| Crystal Dynamics | Production Intern [Summer 2027] | Remote/Flexible - United States | [Apply](https://job-boards.greenhouse.io/crystaldynamics/jobs/4765932005) | 2026-12-18 |
+| DensityAI | Technical Intern (Summer & Fall 2027) | Mountain View, CA | [Apply](https://job-boards.greenhouse.io/densityai/jobs/4435621009) | 2026-12-18 |
+| Element Biosciences | Software Automation Test Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293645004) | 2026-12-18 |
+| Element Biosciences | AI Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293625004) | 2026-12-18 |
+| Eulerity | AI-First Product Manager Intern | New York, New York | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737530006) | 2026-12-18 |
+| Eulerity | Forward Deployed Engineer Intern | New York, New York | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4737533006) | 2026-12-18 |
+| Forward | UI Engineer Intern | Santa Clara | [Apply](https://job-boards.greenhouse.io/forwardnetworks/jobs/8228749003) | 2026-12-18 |
+| GoFundMe | Infrastructure Security Intern (2027) | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380612) | 2026-12-18 |
+| KBRA | 2027 Intern - ABS (Dublin) | Dublin, Ireland | [Apply](https://job-boards.greenhouse.io/krollbondratingagency/jobs/8992750002) | 2026-12-18 |
+| Lucid Motors | AME Intern - Powertrain | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007) | 2026-12-18 |
+| Lucid Motors | AME Intern - Tech Developmnent | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007) | 2026-12-18 |
+| Lucid Motors | AME Intern - Vehicle ExT | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Corporate | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987696002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Creative | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987757002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Digital | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987702002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, FAM (Food, Fitness and More) | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987768002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Influencer | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987708002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Lifestyle Digital | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987713002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Lifestyle (PR) | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987675002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Consumer | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987690002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Media | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987732002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Research and Insights | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987720002) | 2026-12-18 |
+| M Booth | Summer 2027 Intern, Strategic Partnerships | New York, NY | [Apply](https://job-boards.greenhouse.io/mbooth/jobs/8987775002) | 2026-12-18 |
+| Pacific Fusion | Summer 2027 Pulsed Power Engineering Internship | Los Lunas, NM | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4556920009) | 2026-12-18 |
+| Peak Energy | Cell Test Engineer Intern (Spring 2027 - Jan/Feb 2027 start) | Broomfield, Colorado | [Apply](https://job-boards.greenhouse.io/peakenergy/jobs/5331353007) | 2026-12-18 |
 | Planet Labs | Intern, Electrical Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458174) | 2026-12-18 |
+| Planet Labs | Intern, RF Engineer | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/planetlabs/jobs/8458221) | 2026-12-18 |
+| Raisin | Intern Relationship Management and Bank Intelligence (m/f/d) | Berlin, Berlin, Germany | [Apply](https://job-boards.eu.greenhouse.io/raisin/jobs/5084763101) | 2026-12-18 |
+| Renaissance Learning North America | Government Affairs Intern | Remote - US | [Apply](https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5508493008) | 2026-12-18 |
+| Southern Poverty Law Center | Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027) | Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993166002) | 2026-12-18 |
+| Southern Poverty Law Center | Intern, Intelligence Project (Summer 2027) | Atlanta, GA; Jackson, MS; Miami, FL; Montgomery, AL; New Orleans, LA; Washington, DC | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993331002) | 2026-12-18 |
+| Southern Poverty Law Center | Intern, Development - Digital Fundraising (Summer 2027) | Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C. | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993380002) | 2026-12-18 |
+| Southern Poverty Law Center | Intern, Development - Major Gifts and Institutional Giving (Summer 2027) | Atlanta, GA; Jackson, MS; New Orleans, LA; Miami, FL; Montgomery, AL; Washington, D.C. | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8993279002) | 2026-12-18 |
+| Success Academy Charter Schools | Intern, Athletics Operations | Success Academy Charter Schools | [Apply](https://job-boards.greenhouse.io/successacademycharterschool/jobs/5515180008) | 2026-12-18 |
+| Tanium | AI Data Scientist Intern - Summer 2027 | Durham, NC (Hybrid); Emeryville, CA (Hybrid) | [Apply](https://job-boards.greenhouse.io/tanium/jobs/8176472) | 2026-12-18 |
+| Unanet | AI Data Strategy Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8234884003) | 2026-12-18 |
+| Unanet | Customer Advocacy Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236004003) | 2026-12-18 |
+| Unanet | Marketing Operations Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236321003) | 2026-12-18 |
+| Unanet | Talent Development Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236373003) | 2026-12-18 |
+| Unanet | AI Builder Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236374003) | 2026-12-18 |
+| Verkada | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5326620007) | 2026-12-18 |
 | Amperesand | Reliability Engineering Internship Spring 2027 | Reno, Nevada, United States | [Apply](https://job-boards.greenhouse.io/amperesand/jobs/4557421009) | 2026-12-17 |
 | Arcesium | Corporate Marketing Intern | New York | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5326014007) | 2026-12-17 |
 | BGE Inc. Campus Recruiting | NASHVILLE - Land/Site Development, Internship | Nashville, Tennessee, United States | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5514037008) | 2026-12-17 |
@@ -69,6 +123,15 @@ Open an issue or PR.
 | Figure | Developer Productivity Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736955006) | 2026-12-16 |
 | Figure | Middleware Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736967006) | 2026-12-16 |
 | Figure | Test Automation Intern [Summer 2027] | San Jose, CA | [Apply](https://job-boards.greenhouse.io/figureai/jobs/4736958006) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Nebraska | Omaha, NE | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556699009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Arizona | Phoenix, AZ | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556703009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Georgia | Georgia | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556529009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - North Carolina | Charlotte, NC & Raleigh, NC | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556626009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Ohio | New Albany, OH, Conesville, OH, and Franklin Furnace, OH | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556672009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - South Carolina | Moncks Corner, SC | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556637009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Texas | Dallas, TX | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556650009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Virginia | Northern Virginia and Richmond, Virginia | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556661009) | 2026-12-16 |
+| Holder Construction | HolderRISE High School Internship - Nevada | Sparks, NV | [Apply](https://job-boards.greenhouse.io/holderconstruction/jobs/4556717009) | 2026-12-16 |
 | Home Market Foods | R&D Co-Op Food Technologist | Norwood, MA | [Apply](https://job-boards.greenhouse.io/homemarketfoods/jobs/5327705007) | 2026-12-16 |
 | Instacart | Data Science PhD Intern | United States - Remote | [Apply](https://instacart.careers/job/?gh_jid=8488275) | 2026-12-16 |
 | LeoLabs, Inc. | Legal and HR Operations Co-Op (High School Summer Opportunity) | Chantilly, VA | [Apply](https://job-boards.greenhouse.io/leolabsinc/jobs/4556596009) | 2026-12-16 |
