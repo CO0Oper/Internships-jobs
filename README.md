@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2913 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-20.
+2915 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-21.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,8 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Reolink | Graphic Design (Internship) | kuala lumpur | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4561272009) | 2026-12-21 |
+| Reolink | Graphic Design (Internship) | Kuala Lumpur | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4525118009) | 2026-12-21 |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | 2026-12-19 |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) | 2026-12-19 |
 | Southern Poverty Law Center | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) | 2026-12-19 |
