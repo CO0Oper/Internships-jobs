@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2915 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-21.
+2952 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-22.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,8 +14,45 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Divergent | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | 2026-12-22 |
+| A11 | Special Projects Intern (m/f/d) | Munich | [Apply](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8995977002) | 2026-12-21 |
+| aCommerce | Intern - Marketing Planning & Strategy | Jakarta, Indonesia | [Apply](https://job-boards.greenhouse.io/acommerce/jobs/8500155) | 2026-12-21 |
+| Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | 2026-12-21 |
+| Airbnb | Legal Intern, Policy | United States | [Apply](https://careers.airbnb.com/positions/8501658?gh_jid=8501658) | 2026-12-21 |
+| Aircapture | Technical Program Management Intern | Berkeley, CA | [Apply](https://job-boards.greenhouse.io/aircapture/jobs/4737862006) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Hydrology and Hydraulics, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517452008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Public Works, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517223008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Roadway - Transportation, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517411008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Structural Engineering - Transportation, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517372008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Survey, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517280008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | KATY - Structural Engineering - Transportation, Internship | 23501 Cinco Ranch Blvd., Suite A-250, Katy, Texas 77494 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517439008) | 2026-12-21 |
+| BGE Inc. Campus Recruiting | HOUSTON - Planning & Landscape Architecture, Internship | 10777 Westheimer Road, Suite 400, Houston, Texas 77042 | [Apply](https://job-boards.greenhouse.io/bgeinccampus/jobs/5517271008) | 2026-12-21 |
+| CloudSEK | Security Researcher - Intern | Bengaluru, Karnataka, India | [Apply](https://job-boards.greenhouse.io/cloudsek/jobs/6251277004) | 2026-12-21 |
+| Connor, Clark & Lunn Investment Management | Intern, Client Solutions | Vancouver, British Columbia, Canada | [Apply](https://job-boards.greenhouse.io/cclim/jobs/4559393009) | 2026-12-21 |
+| Connor, Clark & Lunn Investment Management | Intern, Client Solutions | Toronto, Ontario, Canada | [Apply](https://job-boards.greenhouse.io/cclim/jobs/4540580009) | 2026-12-21 |
+| Cortland | Investments Intern - Atlanta, GA | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/cortland/jobs/4561732009) | 2026-12-21 |
+| Echo Neurotechnologies | ML Intern | San Francisco, CA | [Apply](https://job-boards.greenhouse.io/echo/jobs/4552580009) | 2026-12-21 |
+| Element Biosciences | Software Development Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004) | 2026-12-21 |
+| Element Biosciences | Sales Operations Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293636004) | 2026-12-21 |
+| EquipmentShare | Intern: IT Project Coordinator | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8463380) | 2026-12-21 |
+| EquipmentShare | Intern: Mechanical Design | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8385820) | 2026-12-21 |
+| EquipmentShare | Intern: Warehouse Associate | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8487853) | 2026-12-21 |
+| EquipmentShare | Intern: Shop Technician (Mechanic) (Pump, Power & HVAC) | San Antonio, TX (Advanced Solutions) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8506204) | 2026-12-21 |
+| Financial Times | FT Operations Intern (6 month, starting January 2027) | United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5083242101) | 2026-12-21 |
+| Formlabs | Talent Brand Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8488495/apply/?gh_jid=8488495) | 2026-12-21 |
+| Lucid Motors | AME Intern - Logistics Engineering | Phoenix, AZ | [Apply](https://lucidmotors.com/careers/search/5290811007?gh_jid=5290811007) | 2026-12-21 |
+| Mitsubishi Motors North America, Inc. | Human Resources Intern | Franklin, TN (Hybrid Position) | [Apply](https://job-boards.greenhouse.io/mitsubishimotorsna/jobs/5517721008) | 2026-12-21 |
+| Naked Farmer Careers | Manager Intern | Tampa, FL | [Apply](https://job-boards.greenhouse.io/nakedfarmer/jobs/6298682004) | 2026-12-21 |
+| Oscar Health | Product Design Intern | New York, New York, United States | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8484120) | 2026-12-21 |
 | Reolink | Graphic Design (Internship) | kuala lumpur | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4561272009) | 2026-12-21 |
 | Reolink | Graphic Design (Internship) | Kuala Lumpur | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4525118009) | 2026-12-21 |
+| SharkNinja | Summer 2027: Product Development Intern, Ninja (May to August) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731398006) | 2026-12-21 |
+| Tapestry | 2027 Intern, Business Operations: Finance & Operations | Mountain View, CA (HQ) | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8994292002) | 2026-12-21 |
+| Tapestry | 2027 MBA Intern, Strategic Partnerships & Commercial Launch | Mountain View, CA (HQ) | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995732002) | 2026-12-21 |
+| The New York Times | Program Operations Intern, Global Security | New York, NY | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766224005) | 2026-12-21 |
+| Unanet | Solutions Engineer Intern | Remote | [Apply](https://job-boards.greenhouse.io/unanet/jobs/8236367003) | 2026-12-21 |
+| US Conec, Ltd. | Engineering Intern - Summer 2027 | Fort Worth, Texas, United States | [Apply](https://job-boards.greenhouse.io/usconec/jobs/4561943009) | 2026-12-21 |
+| Verkada | Hardware Engineer (Summer Co-Op 2027) | San Mateo, CA United States | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331186007) | 2026-12-21 |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397) | 2026-12-19 |
 | Cloudflare | Intern Program Manager (12 month contract) | Hybrid | [Apply](https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417) | 2026-12-19 |
 | Southern Poverty Law Center | Intern, State Community Organizer, Georgia State Office (Summer 2027) | Atlanta, GA | [Apply](https://job-boards.greenhouse.io/southernpovertylawcenter/jobs/8994266002) | 2026-12-19 |
