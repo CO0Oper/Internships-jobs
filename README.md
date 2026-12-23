@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2952 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-22.
+2976 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-23.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,7 +14,31 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| AccuWeather Careers | Forecasting Intern, State College, PA | State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509829) | 2026-12-22 |
+| AccuWeather Careers | Forecasting Intern, Wichita, KS | Wichita, KS | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) | 2026-12-22 |
+| Astranis | Avionics Intern (Spring 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | 2026-12-22 |
+| David Zwirner | Research & Exhibitions Intern | New York, NY | [Apply](https://job-boards.greenhouse.io/davidzwirnergallery/jobs/5334786007) | 2026-12-22 |
 | Divergent | Summer 2027 Business Development (Aerospace & Defense) Intern | Washington, District of Columbia, United States | [Apply](https://job-boards.greenhouse.io/divergent/jobs/5510181008) | 2026-12-22 |
+| DLH | Fire Protection Engineer Intern (1555) | Bethesda, Maryland | [Apply](https://job-boards.greenhouse.io/dlhcorporation/jobs/5318777007) | 2026-12-22 |
+| Element Biosciences | Embedded System Intern | San Diego - Headquarters | [Apply](https://job-boards.greenhouse.io/elementbiosciences/jobs/6293629004) | 2026-12-22 |
+| EquipmentShare | Intern: Human Resources Rotational | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8509120) | 2026-12-22 |
+| KoBold Metals Zambia | 2027 KoBold Zambia Graduate Internship Programme | Lusaka | [Apply](https://job-boards.greenhouse.io/zambold/jobs/4766528005) | 2026-12-22 |
+| Margaux | Product Development Intern | New York, New York | [Apply](https://job-boards.greenhouse.io/margaux/jobs/5519013008) | 2026-12-22 |
+| MongoDB | Sales Intern | Toronto | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446170) | 2026-12-22 |
+| MongoDB | 2027 - Sales Intern, US | Austin; New York City | [Apply](https://www.mongodb.com/careers/job/?gh_jid=8446166) | 2026-12-22 |
+| Moniepoint | Finance Intern | Remote, Nigeria | [Apply](https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943403101) | 2026-12-22 |
+| Phoenix Contact | MarCom Intern - Summer 2027 | Middletown, Pennsylvania | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241636003) | 2026-12-22 |
+| Phoenix Contact | Business Intelligence Intern - Summer 2027 | Middletown, Pennsylvania | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241709003) | 2026-12-22 |
+| Phoenix Contact | Creative Media Intern - Summer 2027 | Middletown, Pennsylvania | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241714003) | 2026-12-22 |
+| Phoenix Contact | Facilities Engineering Intern - Summer 2027 | Middletown, Pennsylvania | [Apply](https://job-boards.greenhouse.io/phoenixcontact/jobs/8241719003) | 2026-12-22 |
+| Prodigal | Founder's Office Intern (Talent) | Mumbai | [Apply](https://job-boards.greenhouse.io/prodigal/jobs/5334232007) | 2026-12-22 |
+| Samsung Research America Internship | 2027 Summer Intern, SoC Modeling | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8989888002) | 2026-12-22 |
+| Tamara | Merchant Acquisition Intern | Sharjah, United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/tamara/jobs/5085861101) | 2026-12-22 |
+| Tamara | Merchant Acquisition Intern | Abu Dhabi, United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/tamara/jobs/5085864101) | 2026-12-22 |
+| Tamara | Merchant Acquisition Intern | Dubai, United Arab Emirates | [Apply](https://job-boards.eu.greenhouse.io/tamara/jobs/5085374101) | 2026-12-22 |
+| Tapestry | 2027 Intern, Software Engineering (Backend) | New York, NY | [Apply](https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002) | 2026-12-22 |
+| Toshiba Global Commerce Solutions - External | Engineering Internship - 2027 | Mexico City Office | [Apply](https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5334484007) | 2026-12-22 |
+| Verkada | Supply Chain Internship - Taiwan | Taipei, Taiwan | [Apply](https://job-boards.greenhouse.io/verkada/jobs/5331169007) | 2026-12-22 |
 | A11 | Special Projects Intern (m/f/d) | Munich | [Apply](https://job-boards.greenhouse.io/projectaservicesgmbhcokg/jobs/8995977002) | 2026-12-21 |
 | aCommerce | Intern - Marketing Planning & Strategy | Jakarta, Indonesia | [Apply](https://job-boards.greenhouse.io/acommerce/jobs/8500155) | 2026-12-21 |
 | Airbnb | Data Science Intern, Guest & Host (PhD) | San Francisco, CA | [Apply](https://careers.airbnb.com/positions/8506861?gh_jid=8506861) | 2026-12-21 |
