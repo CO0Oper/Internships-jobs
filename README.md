@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-2976 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-23.
+3008 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-24.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,38 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Aircall.io, Inc. | Partnerships Intern | Paris Office | [Apply](https://job-boards.greenhouse.io/aircallioinc/jobs/4566894009) | 2026-12-23 |
+| AppLovin | Creator Operations Intern | San Francisco, CA | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) | 2026-12-23 |
+| ATOMS Careers page | Internship – Real Estate Junior Analyst | Madrid, ESP | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8998925002) | 2026-12-23 |
+| CCLFG | Intern, Investment Data Architecture | Vancouver, British Columbia, Canada | [Apply](https://cclfg.cclgroup.com/careers/opportunities/posting/?gh_jid=4566507009) | 2026-12-23 |
+| Dataiku | Finance Intern, Tax, Treasury and Accounts Payable | United States, New York | [Apply](https://job-boards.greenhouse.io/dataiku/jobs/6304228004) | 2026-12-23 |
+| Detroit Lions | Summer Video Intern | Allen Park, MI 48101 | [Apply](https://job-boards.greenhouse.io/detroitlions/jobs/4765085005) | 2026-12-23 |
+| Detroit Lions | Equipment Intern | Allen Park, MI 48101 | [Apply](https://job-boards.greenhouse.io/detroitlions/jobs/4765447005) | 2026-12-23 |
+| GuidePoint Security | Product Marketing Intern - GPSU | Remote | [Apply](https://boards.greenhouse.io/guidepointsecurity/jobs/6306082004?gh_jid=6306082004) | 2026-12-23 |
+| OceanX | Marine Operations Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301896004) | 2026-12-23 |
+| OceanX | Missions Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301931004) | 2026-12-23 |
+| OceanX | Ocean Education Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301694004) | 2026-12-23 |
+| OceanX | Business Operations Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301919004) | 2026-12-23 |
+| OceanX | Junior Producer & Project Coordinator Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301805004) | 2026-12-23 |
+| OceanX | Partnerships Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301672004) | 2026-12-23 |
+| OceanX | Content Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301859004) | 2026-12-23 |
+| OceanX | Data & AI Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301295004) | 2026-12-23 |
+| OceanX | Immersive Creative Technologist Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301830004) | 2026-12-23 |
+| OceanX | Media Asset Operations Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301915004) | 2026-12-23 |
+| OceanX | Missions Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6304812004) | 2026-12-23 |
+| OceanX | Multimedia Design Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301840004) | 2026-12-23 |
+| OceanX | Ocean Data Applications Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301906004) | 2026-12-23 |
+| OceanX | Office of the CEO Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301924004) | 2026-12-23 |
+| OceanX | Partnerships Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301298004) | 2026-12-23 |
+| OceanX | Science Intern | New York City, NY | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301902004) | 2026-12-23 |
+| OceanX | Event Management Intern | Singapore | [Apply](https://job-boards.greenhouse.io/oceanx/jobs/6301782004) | 2026-12-23 |
+| Qube Research & Technologies | 2027 - Internship, Quantitative Research | Houston | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8998828002) | 2026-12-23 |
+| QuEra Computing, Inc. | Applied AI Engineer-Intern | Boston, MA, USA | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008) | 2026-12-23 |
+| Rocket Lab Corporation | Spacecraft Operations Automation Intern | Auckland, NZ | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8241098003) | 2026-12-23 |
+| Samsung Research America Internship | 2027 Summer Intern, Agentic Browser Research Engineer | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8994178002) | 2026-12-23 |
+| Samsung Research America Internship | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA, USA | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002) | 2026-12-23 |
+| SentinelOne | Legal Intern | United States - Remote | [Apply](https://www.sentinelone.com/jobs/?gh_jid=8236578003) | 2026-12-23 |
+| SharkNinja | Summer 2027 Electrical Engineering Intern (May to August) | Needham, MA, United States | [Apply](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4723161006) | 2026-12-23 |
 | AccuWeather Careers | Forecasting Intern, State College, PA | State College, PA | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509829) | 2026-12-22 |
 | AccuWeather Careers | Forecasting Intern, Wichita, KS | Wichita, KS | [Apply](https://job-boards.greenhouse.io/accuweather/jobs/8509792) | 2026-12-22 |
 | Astranis | Avionics Intern (Spring 2027) | San Francisco | [Apply](https://job-boards.greenhouse.io/astranis/jobs/4706026006) | 2026-12-22 |
