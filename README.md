@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3008 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-24.
+3012 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-25.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,10 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Point72 | Quantitative Researcher Intern | London, Paris, Hong Kong | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | 2026-12-24 |
+| Point72 | Quantitative Researcher Intern | Singapore | [Apply](https://boards.greenhouse.io/point72/jobs/8999287002?gh_jid=8999287002) | 2026-12-24 |
+| Reolink | HR Internship | KL Eco City | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4568369009) | 2026-12-24 |
+| Tomofun &#124; Furbo Pet Camera | 【寵物科技公司】IT Intern | Taipei, Taiwan | [Apply](https://job-boards.greenhouse.io/tomofunfurbo/jobs/8242857003) | 2026-12-24 |
 | Aircall.io, Inc. | Partnerships Intern | Paris Office | [Apply](https://job-boards.greenhouse.io/aircallioinc/jobs/4566894009) | 2026-12-23 |
 | AppLovin | Creator Operations Intern | San Francisco, CA | [Apply](https://boards.greenhouse.io/applovin/jobs/4738367006?gh_jid=4738367006) | 2026-12-23 |
 | ATOMS Careers page | Internship – Real Estate Junior Analyst | Madrid, ESP | [Apply](https://job-boards.greenhouse.io/cssmerge/jobs/8998925002) | 2026-12-23 |
