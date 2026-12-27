@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3014 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-26.
+3025 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-27.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,17 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| CLEAR | Brand Protection & Security Intelligence Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506274) | 2026-12-27 |
+| CLEAR | Channel Partnerships MBA Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507032) | 2026-12-27 |
+| CLEAR | Content & Creative Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506272) | 2026-12-27 |
+| CLEAR | Conversational AI & Member Experience Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507036) | 2026-12-27 |
+| CLEAR | Engineering Intern | New York, NY, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8501848) | 2026-12-27 |
+| CLEAR | Marketing Project Coordinator Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506276) | 2026-12-27 |
+| CLEAR | Revenue Operations Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507392) | 2026-12-27 |
+| CLEAR | Product Intern, C1 | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507034) | 2026-12-27 |
+| CLEAR | Product Intern, Travel | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507148) | 2026-12-27 |
+| CLEAR | Revenue Enablement Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506270) | 2026-12-27 |
+| CLEAR | Strategic Operations Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506278) | 2026-12-27 |
 | Fictiv | Sales Admin (Intern) | Guangzhou, China Office | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8926568002) | 2026-12-25 |
 | Fictiv | Program Coordinator (Intern) | Guangzhou, China Office | [Apply](https://job-boards.greenhouse.io/fictiv/jobs/8999890002) | 2026-12-25 |
 | Point72 | Quantitative Researcher Intern | London, Paris, Hong Kong | [Apply](https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002) | 2026-12-24 |
