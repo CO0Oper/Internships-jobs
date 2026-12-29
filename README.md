@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3025 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-28.
+3044 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-29.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,6 +14,25 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| OPSWAT | Information Security Awareness Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://www.opswat.com/jobs/4767327005?gh_jid=4767327005) | 2026-12-29 |
+| OPSWAT | Security Operations Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://www.opswat.com/jobs/4767326005?gh_jid=4767326005) | 2026-12-29 |
+| OPSWAT | Cloud Security Engineering Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | [Apply](https://www.opswat.com/jobs/4767323005?gh_jid=4767323005) | 2026-12-29 |
+| Reolink | HR & Admin Internship | KL ECO CITY | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4561256009) | 2026-12-29 |
+| Burgess & Niple | Electrical Engineering Intern | Roanoke, VA | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4534703009) | 2026-12-28 |
+| Coalition, Inc. | Actuarial Analyst Intern | Any location, Canada | [Apply](https://www.coalitioninc.com/job-posting?gh_jid=4767176005) | 2026-12-28 |
+| Comstock | Asset Management Internship (Real Estate) | Reston VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4570598009) | 2026-12-28 |
+| Comstock | Commercial Real Estate Internship | Reston VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4570638009) | 2026-12-28 |
+| Comstock | Residential Property Management Internship | Rockville MD, Reston VA or Ashburn VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4570566009) | 2026-12-28 |
+| Dropbox | Global Marketing Campaigns Intern (Summer 2027) | Remote - US: All locations | [Apply](https://jobs.dropbox.com/listing/8509807?gh_jid=8509807) | 2026-12-28 |
+| EquipmentShare | Intern: Warehouse Associate | Columbia, MO (Headquarters) | [Apply](https://www.equipmentshare.com/careers/openings/?gh_jid=8498682) | 2026-12-28 |
+| Formlabs | Social Media Producer Intern (Summer 2027) | Somerville, MA | [Apply](https://careers.formlabs.com/job/8517789/apply/?gh_jid=8517789) | 2026-12-28 |
+| Fussball Club Cincinnati LLC (“FC Cincinnati”) | Performance Analyst Intern | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/fccincinnati/jobs/8243928003) | 2026-12-28 |
+| Hydrite | Technical Sales Intern | Cleveland, OH | [Apply](https://job-boards.greenhouse.io/hydritechemicalco/jobs/8517533) | 2026-12-28 |
+| Prometheus Real Estate Group | Prometheus Summer Internship - Asset Management | San Mateo, California, United States | [Apply](https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8231854003) | 2026-12-28 |
+| Teads | Join our Software Engineer Intern & Assistant Network | Montpellier | [Apply](https://job-boards.eu.greenhouse.io/teads1/jobs/5089557101) | 2026-12-28 |
+| Trace3 | Program Management Intern | Colorado Springs, CO | [Apply](https://job-boards.greenhouse.io/trace3/jobs/8517788?gh_jid=8517788) | 2026-12-28 |
+| Trade Republic | Graphic Design Intern | Headquarter | [Apply](https://traderepublic.com/en-de/about?jobId=8243790003&gh_jid=8243790003) | 2026-12-28 |
+| Vast | Space Food Systems Intern | Long Beach, California, United States | [Apply](https://boards.greenhouse.io/vast/jobs/4738248006?gh_jid=4738248006) | 2026-12-28 |
 | CLEAR | Brand Protection & Security Intelligence Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506274) | 2026-12-27 |
 | CLEAR | Channel Partnerships MBA Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8507032) | 2026-12-27 |
 | CLEAR | Content & Creative Intern | New York, New York, United States | [Apply](https://job-boards.greenhouse.io/clear/jobs/8506272) | 2026-12-27 |
