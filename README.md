@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3044 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-29.
+3057 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-30.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,10 +14,23 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Astera Labs | Layout Engineer Intern | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767403005) | 2026-12-30 |
+| Aya Healthcare | Finance Intern (Summer 2027) | San Diego, CA | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8521592?gh_jid=8521592) | 2026-12-29 |
+| Aya Healthcare | Accounting Intern (Summer 2027) | San Diego, CA | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8521584?gh_jid=8521584) | 2026-12-29 |
+| Braze | Field Marketing & Events Intern, LATAM | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8506450) | 2026-12-29 |
+| Braze | Integrated Marketing & Campaigns Intern, LATAM | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8506448) | 2026-12-29 |
+| Braze | Marketing Data & Analytics Intern, LATAM | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8506837) | 2026-12-29 |
+| Burgess & Niple | Architectural Co-Op | Cincinnati, OH | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4569979009) | 2026-12-29 |
+| Engineers Gate | Quantitative Researcher Intern | New York | [Apply](https://job-boards.greenhouse.io/engineersgate/jobs/8521152) | 2026-12-29 |
+| Glydways | Autonomy Software Engineering Intern | Remote | [Apply](https://job-boards.greenhouse.io/glydways/jobs/5340331007) | 2026-12-29 |
 | OPSWAT | Information Security Awareness Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://www.opswat.com/jobs/4767327005?gh_jid=4767327005) | 2026-12-29 |
 | OPSWAT | Security Operations Intern | Ho Chi Minh City, Ho Chi Minh City, Vietnam | [Apply](https://www.opswat.com/jobs/4767326005?gh_jid=4767326005) | 2026-12-29 |
 | OPSWAT | Cloud Security Engineering Intern | Ho Chi Minh City, Ho Chi Minh, Vietnam | [Apply](https://www.opswat.com/jobs/4767323005?gh_jid=4767323005) | 2026-12-29 |
+| Quantum Space | Propulsion Engineering Intern | Rockville, MD or Hawthorne, CA | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4571774009) | 2026-12-29 |
 | Reolink | HR & Admin Internship | KL ECO CITY | [Apply](https://job-boards.greenhouse.io/reolink/jobs/4561256009) | 2026-12-29 |
+| Sharp Electronics | AI & Automation Summer Intern | Montvale, New Jersey, United States | [Apply](https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009) | 2026-12-29 |
+| Syska Hennessy Group | Plumbing Engineering Summer Intern | San Diego, CA | [Apply](https://job-boards.greenhouse.io/syskahennessy/jobs/8189745) | 2026-12-29 |
+| Vast | Construction and Facilities Intern | Long Beach, California, United States | [Apply](https://boards.greenhouse.io/vast/jobs/4725862006?gh_jid=4725862006) | 2026-12-29 |
 | Burgess & Niple | Electrical Engineering Intern | Roanoke, VA | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4534703009) | 2026-12-28 |
 | Coalition, Inc. | Actuarial Analyst Intern | Any location, Canada | [Apply](https://www.coalitioninc.com/job-posting?gh_jid=4767176005) | 2026-12-28 |
 | Comstock | Asset Management Internship (Real Estate) | Reston VA | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4570598009) | 2026-12-28 |
