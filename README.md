@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3057 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-30.
+3078 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-31.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,7 +14,28 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Rocket Lab Corporation | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) | 2026-12-31 |
+| AEG Worldwide | Spring Intern, Product Knowledge (AXS) | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002) | 2026-12-30 |
 | Astera Labs | Layout Engineer Intern | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767403005) | 2026-12-30 |
+| Astera Labs | Physical Design AMS Engineer (Intern) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767405005) | 2026-12-30 |
+| Astera Labs | Analog/Mixed Signal Design Engineer (Intern) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767404005) | 2026-12-30 |
+| AXS | Spring Intern, Product Knowledge (AXS) | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/axs/jobs/8971826002) | 2026-12-30 |
+| Dalio Family Office | Knowledge Engineering Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307415004) | 2026-12-30 |
+| Dalio Family Office | Legal Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307859004) | 2026-12-30 |
+| Dalio Family Office | Philanthropies Programs and Operations Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307423004) | 2026-12-30 |
+| Dalio Family Office | Operations & Projects Summer Intern | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307405004) | 2026-12-30 |
+| Dalio Family Office | Tax Operations Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308069004) | 2026-12-30 |
+| Dalio Family Office | Communications Intern - Summer 2027 | New York, NY | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307420004) | 2026-12-30 |
+| Dalio Family Office | Finance & Accounting Operations Intern | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307862004) | 2026-12-30 |
+| Dalio Family Office | Global Real Estate Operations Intern | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307977004) | 2026-12-30 |
+| Dalio Family Office | Global Strategic Planning Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6308074004) | 2026-12-30 |
+| Dalio Family Office | Data Intern - Summer 2027 | Westport, CT | [Apply](https://job-boards.greenhouse.io/marinomanagementllc/jobs/6307409004) | 2026-12-30 |
+| Medecins Sans Frontieres (Doctors Without Borders) - United States | Social Media for Science Intern | Washington, District of Columbia, United States | [Apply](https://job-boards.greenhouse.io/msfcareers/jobs/5518942008) | 2026-12-30 |
+| Muon Space | Product Management Intern-Information Systems (Summer 2027) | San Jose, CA | [Apply](https://job-boards.greenhouse.io/muonspace/jobs/5341005007) | 2026-12-30 |
+| Oscar Health | Pharmacy Intern | New York, New York, United States | [Apply](https://oscarhealth.com/careers/jobs?gh_jid=8521556) | 2026-12-30 |
+| Rocket Lab Corporation | Information Systems Intern Summer 2027 | Albuquerque, NM | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8237280003) | 2026-12-30 |
+| Rocket Lab Corporation | Spacecraft Operations Intern Summer 2027 | Littleton, CO | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246878003) | 2026-12-30 |
+| The Health Management Academy | Intern, IT Helpdesk | Arlington, VA | [Apply](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5521809008) | 2026-12-30 |
 | Aya Healthcare | Finance Intern (Summer 2027) | San Diego, CA | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8521592?gh_jid=8521592) | 2026-12-29 |
 | Aya Healthcare | Accounting Intern (Summer 2027) | San Diego, CA | [Apply](https://www.ayahealthcare.com/corporate-careers/jobs/8521584?gh_jid=8521584) | 2026-12-29 |
 | Braze | Field Marketing & Events Intern, LATAM | São Paulo | [Apply](https://job-boards.greenhouse.io/braze/jobs/8506450) | 2026-12-29 |
