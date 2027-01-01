@@ -2,8 +2,8 @@
 
 ## Summer 2027
 
-3078 internships across every field for the 2027 season, pulled
-every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2026-12-31.
+3082 internships across every field for the 2027 season, pulled
+every night from 6,700+ Greenhouse and Ashby job boards. Newest first. Last updated 2027-01-01.
 Raw data: [data/summer-2027.json](data/summer-2027.json).
 
 Maintained by [RoleInbox](https://roleinbox.com) — a job-application copilot that applies
@@ -14,7 +14,11 @@ Open an issue or PR.
 
 | Company | Role | Location | Apply | Posted |
 | --- | --- | --- | --- | --- |
+| Elite Dental Partners | Business Development Intern | Chicago, Illinois, United States | [Apply](https://job-boards.greenhouse.io/elitedentalpartnersllc/jobs/5342022007) | 2026-12-31 |
+| Prometheus Real Estate Group | Prometheus Summer Internship - Promethean Services (HR) and Learning & Development | San Mateo, California, United States | [Apply](https://job-boards.greenhouse.io/prometheusrealestategroup/jobs/8247867003) | 2026-12-31 |
 | Rocket Lab Corporation | Spacecraft Operations Intern Summer 2027 | Long Beach, CA | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/8246867003) | 2026-12-31 |
+| Samsung Research America Internship | 2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002) | 2026-12-31 |
+| Samsung Research America Internship | 2027 Summer Intern, AI Wireless Research | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002) | 2026-12-31 |
 | AEG Worldwide | Spring Intern, Product Knowledge (AXS) | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002) | 2026-12-30 |
 | Astera Labs | Layout Engineer Intern | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767403005) | 2026-12-30 |
 | Astera Labs | Physical Design AMS Engineer (Intern) | Singapore, Singapore | [Apply](https://job-boards.greenhouse.io/asteralabs/jobs/4767405005) | 2026-12-30 |
